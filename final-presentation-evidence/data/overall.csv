@@ -1,0 +1,10 @@
+model,source,category,n,mean,maximum
+OpenAI,Codex original,Overall,18,96.38888888888889,100
+OpenAI,Human approved,Overall,18,96.94444444444444,100
+OpenAI,Claude independent,Overall,18,95.66666666666667,100
+Claude,Codex original,Overall,19,93.6842105263158,100
+Claude,Human approved,Overall,19,94.21052631578948,100
+Claude,Claude independent,Overall,19,94.3157894736842,100
+Gemini,Codex original,Overall,17,88.82352941176471,100
+Gemini,Human approved,Overall,17,89.82352941176471,100
+Gemini,Claude independent,Overall,17,89.41176470588235,100

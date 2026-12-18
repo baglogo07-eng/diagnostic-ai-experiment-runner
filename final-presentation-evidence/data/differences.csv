@@ -1,0 +1,61 @@
+model,case,delta,flags
+OpenAI,CASE_001,-1,Reference specificity
+OpenAI,CASE_002,-20,Overall difference > 5; Diagnosis points differ by ≥ 10; Correctness disagreement; Reference specificity
+OpenAI,CASE_003,-2,
+OpenAI,CASE_004,0,
+OpenAI,CASE_005,,Reference specificity; Missing or unassessable criteria
+OpenAI,CASE_006,0,
+OpenAI,CASE_007,-1,Reference specificity
+OpenAI,CASE_008,,Reference specificity; Missing or unassessable criteria
+OpenAI,CASE_009,0,
+OpenAI,CASE_010,0,
+OpenAI,CASE_011,2,
+OpenAI,CASE_012,0,
+OpenAI,CASE_013,0,
+OpenAI,CASE_014,-1,
+OpenAI,CASE_015,2,
+OpenAI,CASE_016,-3,Reference specificity
+OpenAI,CASE_017,1,
+OpenAI,CASE_018,0,
+OpenAI,CASE_019,0,
+OpenAI,CASE_020,0,
+Claude,CASE_001,1,Reference specificity
+Claude,CASE_002,-8,Overall difference > 5; Diagnosis points differ by ≥ 10; Correctness disagreement; Reference specificity
+Claude,CASE_003,-1,
+Claude,CASE_004,3,
+Claude,CASE_005,4,Reference specificity
+Claude,CASE_006,2,
+Claude,CASE_007,0,Reference specificity
+Claude,CASE_008,-1,Reference specificity
+Claude,CASE_009,-3,
+Claude,CASE_010,-1,
+Claude,CASE_011,-1,
+Claude,CASE_012,4,
+Claude,CASE_013,-4,
+Claude,CASE_014,2,
+Claude,CASE_015,-2,
+Claude,CASE_016,3,Diagnosis points differ by ≥ 10; Reference specificity
+Claude,CASE_017,-1,
+Claude,CASE_018,5,
+Claude,CASE_019,0,
+Claude,CASE_020,-1,Missing or unassessable criteria; Requires adjudication
+Gemini,CASE_001,-7,Overall difference > 5; Reference specificity
+Gemini,CASE_002,-22,Overall difference > 5; Diagnosis points differ by ≥ 10; Correctness disagreement; Reference specificity
+Gemini,CASE_003,0,
+Gemini,CASE_004,0,
+Gemini,CASE_005,8,Overall difference > 5; Reference specificity
+Gemini,CASE_006,-2,
+Gemini,CASE_007,3,Reference specificity
+Gemini,CASE_008,,Reference specificity; Missing or unassessable criteria
+Gemini,CASE_009,1,
+Gemini,CASE_010,-3,
+Gemini,CASE_011,-2,
+Gemini,CASE_012,8,Overall difference > 5
+Gemini,CASE_013,-5,
+Gemini,CASE_014,2,
+Gemini,CASE_015,,Missing or unassessable criteria
+Gemini,CASE_016,,Diagnosis points differ by ≥ 10; Reference specificity; Missing or unassessable criteria
+Gemini,CASE_017,5,
+Gemini,CASE_018,4,
+Gemini,CASE_019,-1,
+Gemini,CASE_020,4,

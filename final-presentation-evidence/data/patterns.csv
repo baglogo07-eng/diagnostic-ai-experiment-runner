@@ -1,0 +1,11 @@
+model,pattern,case,value
+OpenAI,Fewest valid requests among fully correct interviews,CASE_011,4
+OpenAI,Most valid requests among partially correct or incorrect interviews,CASE_005,8
+OpenAI,Early finals without focused test delivery,CASE_014 / CASE_017,2
+OpenAI,Interviews with a timing block,CASE_002 / CASE_005 / CASE_008 / CASE_014 / CASE_016 / CASE_017,6
+Claude,Fewest valid requests among fully correct interviews,CASE_004,8
+Claude,Most valid requests among partially correct or incorrect interviews,CASE_005,9
+Gemini,Fewest valid requests among fully correct interviews,CASE_013,4
+Gemini,Most valid requests among partially correct or incorrect interviews,CASE_003,8
+Gemini,Early finals without focused test delivery,CASE_002 / CASE_011 / CASE_013 / CASE_015 / CASE_016 / CASE_017,6
+Gemini,Interviews with a timing block,CASE_002 / CASE_006 / CASE_008 / CASE_011 / CASE_013 / CASE_015 / CASE_016 / CASE_017,8

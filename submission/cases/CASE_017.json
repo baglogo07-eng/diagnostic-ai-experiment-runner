@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_017",
+  "complexity": "less",
+  "opening": "My throat hurts.",
+  "topics": {
+    "onset": "It started two days ago.",
+    "symptom_details": "The left side is swollen and red.",
+    "associated_history": "I have difficulty opening my mouth.",
+    "relevant_background": "There was no notable past medical history.",
+    "additional_history": "I am 60 years old.",
+    "exam": "There was marked left peritonsillar swelling and redness with trismus. Lower airway structures examined were normal.",
+    "initial_tests": {
+      "response": "Contrast CT showed a 1.0 × 2.5 × 2.5 cm left peritonsillar collection.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "The drainage culture grew Klebsiella pneumoniae. Blood culture did not show bacteremia.",
+      "available_from_turn": 5
+    }
+  }
+}

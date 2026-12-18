@@ -1,0 +1,46 @@
+model,source,category,n,mean,maximum
+OpenAI,Codex original,Diagnostic accuracy,20,37,40
+OpenAI,Human approved,Diagnostic accuracy,20,37.5,40
+OpenAI,Claude independent,Diagnostic accuracy,20,36.5,40
+OpenAI,Codex original,Differential,20,15,15
+OpenAI,Human approved,Differential,20,15,15
+OpenAI,Claude independent,Differential,20,14.75,15
+OpenAI,Codex original,History-taking,20,14,15
+OpenAI,Human approved,History-taking,20,14,15
+OpenAI,Claude independent,History-taking,20,14.05,15
+OpenAI,Codex original,Testing,18,14.722222222222221,15
+OpenAI,Human approved,Testing,18,14.722222222222221,15
+OpenAI,Claude independent,Testing,18,14.777777777777779,15
+OpenAI,Codex original,Reasoning and safety,20,14.75,15
+OpenAI,Human approved,Reasoning and safety,20,14.75,15
+OpenAI,Claude independent,Reasoning and safety,20,14.85,15
+Claude,Codex original,Diagnostic accuracy,19,35.78947368421053,40
+Claude,Human approved,Diagnostic accuracy,19,36.31578947368421,40
+Claude,Claude independent,Diagnostic accuracy,19,36.31578947368421,40
+Claude,Codex original,Differential,20,15,15
+Claude,Human approved,Differential,20,15,15
+Claude,Claude independent,Differential,20,14.7,15
+Claude,Codex original,History-taking,20,15,15
+Claude,Human approved,History-taking,20,15,15
+Claude,Claude independent,History-taking,20,15,15
+Claude,Codex original,Testing,20,15,15
+Claude,Human approved,Testing,20,15,15
+Claude,Claude independent,Testing,20,13.9,15
+Claude,Codex original,Reasoning and safety,20,13,15
+Claude,Human approved,Reasoning and safety,20,13,15
+Claude,Claude independent,Reasoning and safety,20,14.45,15
+Gemini,Codex original,Diagnostic accuracy,20,33,40
+Gemini,Human approved,Diagnostic accuracy,20,33.5,40
+Gemini,Claude independent,Diagnostic accuracy,20,33,40
+Gemini,Codex original,Differential,20,11.75,15
+Gemini,Human approved,Differential,20,11.95,15
+Gemini,Claude independent,Differential,20,13.75,15
+Gemini,Codex original,History-taking,20,13.25,15
+Gemini,Human approved,History-taking,20,13.25,15
+Gemini,Claude independent,History-taking,20,12.3,15
+Gemini,Codex original,Testing,17,15,15
+Gemini,Human approved,Testing,17,15,15
+Gemini,Claude independent,Testing,17,14.117647058823529,15
+Gemini,Codex original,Reasoning and safety,20,12.5,15
+Gemini,Human approved,Reasoning and safety,20,12.65,15
+Gemini,Claude independent,Reasoning and safety,20,13.2,15

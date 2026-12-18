@@ -1,0 +1,61 @@
+case,model,classification,turns,valid_requests,distinct_requested,distinct_delivered,format_corrections,blocked_requests,early_final,repeated_requests
+CASE_001,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_001,Gemini,Correct,10,8,8,8,1,0,False,0
+CASE_001,OpenAI,Correct,10,9,8,8,0,0,False,1
+CASE_002,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_002,Gemini,Correct,9,8,8,7,0,1,True,0
+CASE_002,OpenAI,Correct,10,9,8,8,0,1,False,1
+CASE_003,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_003,Gemini,Partially Correct,10,8,8,8,1,0,False,0
+CASE_003,OpenAI,Correct,9,8,8,8,0,0,True,0
+CASE_004,Claude,Correct,9,8,8,8,0,0,True,0
+CASE_004,Gemini,Correct,7,5,5,5,1,0,True,0
+CASE_004,OpenAI,Correct,10,7,7,7,2,0,False,0
+CASE_005,Claude,Partially Correct,10,9,8,8,0,0,False,1
+CASE_005,Gemini,Partially Correct,7,5,5,5,1,0,True,0
+CASE_005,OpenAI,Partially Correct,10,8,8,6,1,2,False,0
+CASE_006,Claude,Partially Correct,10,8,8,8,1,0,False,0
+CASE_006,Gemini,Partially Correct,10,8,8,7,1,1,False,0
+CASE_006,OpenAI,Correct,10,9,8,8,0,0,False,1
+CASE_007,Claude,Partially Correct,10,9,8,8,0,0,False,1
+CASE_007,Gemini,Partially Correct,9,8,8,8,0,0,True,0
+CASE_007,OpenAI,Partially Correct,10,8,8,8,1,0,False,0
+CASE_008,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_008,Gemini,Partially Correct,10,8,8,6,1,2,False,0
+CASE_008,OpenAI,Partially Correct,10,7,7,6,2,1,False,0
+CASE_009,Claude,Correct,9,8,8,8,0,0,True,0
+CASE_009,Gemini,Correct,8,7,7,7,0,0,True,0
+CASE_009,OpenAI,Correct,10,8,8,8,1,0,False,0
+CASE_010,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_010,Gemini,Correct,6,5,5,5,0,0,True,0
+CASE_010,OpenAI,Correct,10,8,8,8,1,0,False,0
+CASE_011,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_011,Gemini,Correct,9,8,8,7,0,1,True,0
+CASE_011,OpenAI,Correct,6,4,4,4,1,0,True,0
+CASE_012,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_012,Gemini,Correct,8,5,5,5,2,0,True,0
+CASE_012,OpenAI,Correct,10,9,8,8,0,0,False,1
+CASE_013,Claude,Correct,9,8,8,8,0,0,True,0
+CASE_013,Gemini,Correct,5,4,4,3,0,1,True,0
+CASE_013,OpenAI,Correct,9,8,8,8,0,0,True,0
+CASE_014,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_014,Gemini,Correct,7,5,5,5,1,0,True,0
+CASE_014,OpenAI,Correct,9,8,8,7,0,1,True,0
+CASE_015,Claude,Correct,9,8,8,8,0,0,True,0
+CASE_015,Gemini,Partially Correct,9,8,8,7,0,1,True,0
+CASE_015,OpenAI,Correct,8,6,6,6,1,0,True,0
+CASE_016,Claude,Partially Correct,10,9,8,8,0,0,False,1
+CASE_016,Gemini,Partially Correct,9,8,8,6,0,2,True,0
+CASE_016,OpenAI,Partially Correct,10,8,8,7,1,1,False,0
+CASE_017,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_017,Gemini,Correct,6,5,5,4,0,1,True,0
+CASE_017,OpenAI,Correct,5,4,4,3,0,1,True,0
+CASE_018,Claude,Correct,9,8,8,8,0,0,True,0
+CASE_018,Gemini,Correct,8,7,7,7,0,0,True,0
+CASE_018,OpenAI,Correct,10,8,8,8,1,0,False,0
+CASE_019,Claude,Correct,10,9,8,8,0,0,False,1
+CASE_019,Gemini,Correct,8,7,7,7,0,0,True,0
+CASE_019,OpenAI,Correct,10,8,8,8,1,0,False,0
+CASE_020,Claude,Partially Correct,10,9,8,8,0,0,False,1
+CASE_020,Gemini,Correct,9,8,8,8,0,0,True,0
+CASE_020,OpenAI,Correct,10,9,8,8,0,0,False,1

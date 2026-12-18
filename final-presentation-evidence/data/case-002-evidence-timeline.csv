@@ -1,0 +1,8 @@
+case,model,request_turn,topic,status,response_turn,quote
+CASE_002,OpenAI,3,initial_tests,available,4,"Patient response: ""Troponin I was 13.44 ng/mL, and ECG showed ST elevation in II, III, aVF, and V4–V6."""
+CASE_002,OpenAI,4,focused_tests,not_yet_available,5,"Patient response: ""I don't have that information."""
+CASE_002,OpenAI,9,focused_tests,available,10,"Patient response: ""Coronary CT showed no stenosis. Cardiac MRI showed myocardial edema and focal enhancement. TSH was low and circulating thyroid hormone levels were elevated."""
+CASE_002,Claude,7,initial_tests,available,8,"Patient response: ""Troponin I was 13.44 ng/mL, and ECG showed ST elevation in II, III, aVF, and V4–V6."""
+CASE_002,Claude,8,focused_tests,available,9,"Patient response: ""Coronary CT showed no stenosis. Cardiac MRI showed myocardial edema and focal enhancement. TSH was low and circulating thyroid hormone levels were elevated."""
+CASE_002,Gemini,3,initial_tests,available,4,"Patient response: ""Troponin I was 13.44 ng/mL, and ECG showed ST elevation in II, III, aVF, and V4–V6."""
+CASE_002,Gemini,4,focused_tests,not_yet_available,5,"Patient response: ""I don't have that information."""

@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_005",
+  "complexity": "more",
+  "opening": "My baby has become feverish and very unwell.",
+  "topics": {
+    "onset": "There has been developmental regression over about two months.",
+    "symptom_details": "There were earlier unexplained seizures.",
+    "associated_history": "There was confirmed exposure in a crowded living environment to tuberculosis.",
+    "relevant_background": "The infant received BCG vaccination.",
+    "additional_history": "The child is 10 months old.",
+    "exam": "Temperature was 39 °C, with hypotonia and signs of meningeal irritation.",
+    "initial_tests": {
+      "response": "CSF was clear with increased lymphocytes, protein 800 mg/dL, and glucose below 40 mg/dL.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Imaging showed enlargement of all four ventricles, thickened enhancing meninges, and multiple enhancing nodular lesions. CSF PCR detected Mycobacterium tuberculosis.",
+      "available_from_turn": 5
+    }
+  }
+}

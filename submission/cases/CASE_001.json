@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_001",
+  "complexity": "more",
+  "opening": "My breasts look uneven.",
+  "topics": {
+    "onset": "It was noticed months after I went to hospital with chest symptoms.",
+    "symptom_details": "I had sudden chest pain and shortness of breath at that earlier visit.",
+    "associated_history": "I had implants placed in both breasts four years earlier.",
+    "relevant_background": "I have chronic obstructive pulmonary disease.",
+    "additional_history": "I have a history of smoking.",
+    "exam": "There were pockets of fluid around the left implant. The respiratory examination was unremarkable.",
+    "initial_tests": {
+      "response": "The earlier chest scan showed a small left-sided effusion and no pulmonary embolism.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Breast MRI showed a linguini sign and material outside the left implant. Subsequent chest CT showed left subpleural nodules of similar density to the implant.",
+      "available_from_turn": 5
+    }
+  }
+}

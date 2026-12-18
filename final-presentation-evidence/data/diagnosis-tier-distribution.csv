@@ -1,0 +1,10 @@
+model,source,score_40,score_30,score_20,score_10,score_0,unresolved
+OpenAI,Codex original,15,4,1,0,0,0
+OpenAI,Human approved,16,3,1,0,0,0
+OpenAI,Claude independent,15,3,2,0,0,0
+Claude,Codex original,14,3,1,1,0,1
+Claude,Human approved,15,3,1,1,0,0
+Claude,Claude independent,14,4,2,0,0,0
+Gemini,Codex original,12,4,2,2,0,0
+Gemini,Human approved,13,3,2,2,0,0
+Gemini,Claude independent,12,3,4,1,0,0

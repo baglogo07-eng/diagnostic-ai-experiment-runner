@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_015",
+  "complexity": "less",
+  "opening": "A small red lump has appeared on my left upper eyelid.",
+  "topics": {
+    "onset": "It appeared two months ago.",
+    "symptom_details": "It has gradually enlarged.",
+    "associated_history": "It is not painful.",
+    "relevant_background": "I did not have recent trauma.",
+    "additional_history": "No significant prior illness or similar family history was reported.",
+    "exam": "There was a small well-defined, reddish, firm lesion. Vision was 20/20 bilaterally and intraocular pressures were normal.",
+    "initial_tests": {
+      "response": "Complete blood count was normal.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Histology showed small proliferating vessels in a lobular pattern without nuclear atypia.",
+      "available_from_turn": 5
+    }
+  }
+}

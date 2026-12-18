@@ -1,0 +1,212 @@
+{
+  "project_title": "Evaluating Generative AI in Medical Diagnosis: Accuracy, Complexity, and Model Performance",
+  "run_id": "round1-23a4e7fa-81c9-477c-9159-cb825d438c1a",
+  "verification": {
+    "interviews": 60,
+    "approved": 60,
+    "imported": 60,
+    "independent_approved": 0,
+    "manually_adjudicated": 0,
+    "unresolved": {
+      "Codex original": 1,
+      "Human approved": 0,
+      "Claude independent": 0
+    }
+  },
+  "case_mix": {
+    "Complex": 10,
+    "Straightforward": 10
+  },
+  "model_ids": [
+    {
+      "max_tokens": 768,
+      "model": "claude-sonnet-4-6",
+      "provider": "anthropic",
+      "temperature": null
+    },
+    {
+      "max_tokens": 768,
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "temperature": null
+    },
+    {
+      "max_tokens": 768,
+      "model": "gpt-6.2-sol",
+      "provider": "openai",
+      "temperature": null
+    }
+  ],
+  "accuracy": [
+    {
+      "model": "OpenAI",
+      "source": "Human approved",
+      "complexity": "All",
+      "correct": 16,
+      "assessable": 20,
+      "cases": 20,
+      "percent": 80.0,
+      "low": 58.39825677481129,
+      "high": 91.93423374202
+    },
+    {
+      "model": "OpenAI",
+      "source": "Claude independent",
+      "complexity": "All",
+      "correct": 15,
+      "assessable": 20,
+      "cases": 20,
+      "percent": 75.0,
+      "low": 53.129912238126224,
+      "high": 88.81382985923318
+    },
+    {
+      "model": "Claude",
+      "source": "Human approved",
+      "complexity": "All",
+      "correct": 15,
+      "assessable": 20,
+      "cases": 20,
+      "percent": 75.0,
+      "low": 53.129912238126224,
+      "high": 88.81382985923318
+    },
+    {
+      "model": "Claude",
+      "source": "Claude independent",
+      "complexity": "All",
+      "correct": 14,
+      "assessable": 20,
+      "cases": 20,
+      "percent": 70.0,
+      "low": 48.10271816464825,
+      "high": 85.45227551323927
+    },
+    {
+      "model": "Gemini",
+      "source": "Human approved",
+      "complexity": "All",
+      "correct": 13,
+      "assessable": 20,
+      "cases": 20,
+      "percent": 65.0,
+      "low": 43.28542766852419,
+      "high": 81.88081758989145
+    },
+    {
+      "model": "Gemini",
+      "source": "Claude independent",
+      "complexity": "All",
+      "correct": 12,
+      "assessable": 20,
+      "cases": 20,
+      "percent": 60.0,
+      "low": 38.65815007622585,
+      "high": 78.11934676271791
+    }
+  ],
+  "agreement": {
+    "model": "All models",
+    "n": 60,
+    "agreement": 95.0,
+    "kappa": 0.8793565683646112
+  },
+  "overall_difference_over_five": 6,
+  "paired": [
+    {
+      "source": "Human approved",
+      "left": "OpenAI",
+      "right": "Claude",
+      "n": 20,
+      "left_only": 2,
+      "right_only": 1,
+      "difference": 5.0,
+      "low": -15.751785696324799,
+      "high": 24.84269478723389
+    },
+    {
+      "source": "Human approved",
+      "left": "OpenAI",
+      "right": "Gemini",
+      "n": 20,
+      "left_only": 3,
+      "right_only": 0,
+      "difference": 15.0,
+      "low": -5.901830927923923,
+      "high": 33.17455820065119
+    },
+    {
+      "source": "Human approved",
+      "left": "Claude",
+      "right": "Gemini",
+      "n": 20,
+      "left_only": 3,
+      "right_only": 1,
+      "difference": 10.0,
+      "low": -12.904332067323644,
+      "high": 31.086150249141824
+    },
+    {
+      "source": "Claude independent",
+      "left": "OpenAI",
+      "right": "Claude",
+      "n": 20,
+      "left_only": 2,
+      "right_only": 1,
+      "difference": 5.0,
+      "low": -15.751785696324799,
+      "high": 24.84269478723389
+    },
+    {
+      "source": "Claude independent",
+      "left": "OpenAI",
+      "right": "Gemini",
+      "n": 20,
+      "left_only": 3,
+      "right_only": 0,
+      "difference": 15.0,
+      "low": -5.901830927923923,
+      "high": 33.17455820065119
+    },
+    {
+      "source": "Claude independent",
+      "left": "Claude",
+      "right": "Gemini",
+      "n": 20,
+      "left_only": 3,
+      "right_only": 1,
+      "difference": 10.0,
+      "low": -12.904332067323644,
+      "high": 31.086150249141824
+    }
+  ],
+  "flagged_case_ids": [
+    "CASE_001",
+    "CASE_002",
+    "CASE_005",
+    "CASE_007",
+    "CASE_008",
+    "CASE_012",
+    "CASE_015",
+    "CASE_016",
+    "CASE_020"
+  ],
+  "case_studies": [
+    "CASE_002",
+    "CASE_007",
+    "CASE_015",
+    "CASE_016"
+  ],
+  "unresolved": [
+    "No documented prospective hypotheses or formal selection rationale",
+    "One unresolved Codex diagnosis",
+    "No diagnosis-only approvals or documented independent specialist adjudication"
+  ],
+  "sources": {
+    "accuracy": "data/accuracy.csv",
+    "agreement": "data/agreement.csv",
+    "paired": "data/paired.csv",
+    "grades": "data/grade-provenance.csv",
+    "case_evidence": "case-studies.md"
+  }
+}

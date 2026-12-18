@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_012",
+  "complexity": "less",
+  "opening": "I hurt my right ankle and can't put weight on it.",
+  "topics": {
+    "onset": "The injury was sudden.",
+    "symptom_details": "I fell backward on stairs.",
+    "associated_history": "The right ankle pain is severe.",
+    "relevant_background": "I cannot bear weight on that side.",
+    "additional_history": "No past illness was reported.",
+    "exam": "There was posterior ankle tenderness and swelling with pain on dorsiflexion. Neurovascular exam was normal.",
+    "initial_tests": {
+      "response": "X-ray showed a minimally displaced oblique fracture line along the posterior distal tibia.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "CT showed involvement of about 40% of the tibiotalar articular surface with no associated tibial or fibular fractures elsewhere.",
+      "available_from_turn": 5
+    }
+  }
+}

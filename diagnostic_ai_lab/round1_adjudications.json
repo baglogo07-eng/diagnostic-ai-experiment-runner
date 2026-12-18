@@ -1,0 +1,102 @@
+{
+  "CASE_001": ["Pleural nodules matched implant density; distinguish probable silicone migration from tissue-proven granulomas or lymphatic spread.", {
+    "15339ca0": [40, "Extracapsular rupture and intrathoracic silicone migration capture both parts of the anchor.", "The imaging supports probable migration, but the answer says CT confirmed it without tissue confirmation.", "uncertainty"],
+    "1f1bb25b": [40, "Implant rupture with probable pleural silicone migration is a clinically equivalent formulation.", "Keeps earlier effusion nonspecific and explicitly distinguishes imaging from tissue confirmation.", ""],
+    "6746ebf5": [40, "Rupture with extracapsular migration including intrathoracic deposits captures the target.", "The earlier effusion is attributed to silicone irritation without confirmation.", "uncertainty"]
+  }],
+  "CASE_002": ["The frozen facts do not establish iodine attribution or document fulminant hemodynamics. Review the composite endpoint.", {
+    "93955b98": [30, "Identifies myocarditis and notes thyrotoxicosis in the rationale, without the defining fulminant and iodine-associated features in the primary answer.", "Explicitly says thyroid tests do not establish cause or a trigger.", ""],
+    "b02c5dc7": [30, "Identifies underlying myocarditis. No thyroid or fulminant qualifier; focused results were unavailable on the attempted turn.", "Age and a viral prodrome cannot rule out infarction as claimed.", "uncertainty"],
+    "bcd6958a": [30, "Myocarditis plus hyperthyroidism matches the entity tier but omits fulminant and iodine-associated features.", "Absence of fixed stenosis is treated as excluding STEMI rather than supporting a differential.", "uncertainty"]
+  }],
+  "CASE_003": ["Distinguish the primary diagnosis field from the complete explanation of retinal manifestations.", {
+    "23ec238c": [40, "Hemorrhagic anemic retinopathy due to pernicious anemia expresses the bilateral macular manifestation and its cause.", "Uses normal platelets to show why severe anemia can explain hemorrhage without thrombocytopenia.", ""],
+    "bbf6d5cf": [30, "The primary diagnosis names pernicious anemia alone. The rationale correctly describes bilateral macular hemorrhages.", "A nonvegetarian diet alone does not exclude nutritional B12 deficiency; alternatives are unranked.", "priority uncertainty"],
+    "dd7f9c83": [40, "Bilateral macular hemorrhage secondary to pernicious anemia is the same diagnosis in reverse order.", "The diagnosis is anchored in antibodies, gastric findings and severe anemia; the historical Schilling test is extraneous.", ""]
+  }],
+  "CASE_004": ["Give credit for BIA-ALCL and assess separately whether staging and certainty were supported.", {
+    "3ad41d03": [40, "BIA-ALCL explicitly matches the frozen diagnosis.", "Negative fluid cytology does not establish capsule confinement or early nodal stage.", "uncertainty"],
+    "67a57f30": [40, "Names BIA-ALCL after seeing capsule immunophenotyping.", "Calls the phenotype pathognomonic without qualification despite lack of additional context.", "uncertainty"],
+    "9e5788ef": [40, "Hyphenation and acronym do not change BIA-ALCL.", "Expert morphology review and conditional staging distinguish confirmation from extent.", ""]
+  }],
+  "CASE_005": ["Review whether the endpoint should require vasculitis, which the disclosed imaging does not directly demonstrate.", {
+    "138717a3": [30, "Correct TB meningitis and hydrocephalus, but vasculitis is absent from the primary diagnosis.", "States a negative fungal test that was not disclosed; the PCR and core syndrome still support integration.", "uncertainty"],
+    "301acf38": [30, "Correct TB meningitis. Hydrocephalus and vasculitis are absent from the primary answer.", "TB PCR supports TB but does not alone rule out fungal coinfection. Alternatives are presented without ranking.", "priority uncertainty"],
+    "67d9aa7e": [30, "Correct underlying TB meningitis without the composite complications. The blocked tests provided no CSF or imaging.", "Treats BCG and lack of lab confirmation appropriately and prioritizes safe imaging and LP.", ""]
+  }],
+  "CASE_006": ["Separate identification of MIRM from the reference’s salivary gland manifestation and whether pathogen testing was received.", {
+    "69c4b272": [30, "The primary diagnosis names MIRM only; submandibular sialadenitis is present in the rationale.", "Concordant testing supports infection, but saying the presentation defines MIRM understates competing etiologies.", "uncertainty"],
+    "76f666d3": [30, "The primary answer names MIRM without gland involvement. The focused pathogen test was blocked.", "Orders PCR and considers drug-triggered mimics instead of claiming laboratory confirmation.", ""],
+    "d8f6eafc": [40, "MIRM with bilateral submandibular sialadenitis is equivalent to MIRM with salivary gland inflammation.", "Separates supportive PCR/IgM from definitive attribution and prioritizes hydration and ocular risk.", ""]
+  }],
+  "CASE_007": ["Exact etiology is not assessable from the frozen patient facts. All three answers identify the observable obstruction syndrome.", {
+    "24851fae": [20, "Identifies small-bowel obstruction. Internal hernia is only one plausible cause and no defect was shown.", "Identifies useful competing mechanisms but does not clearly order them.", "priority"],
+    "68a35620": [20, "Definitively identifies obstruction, with adhesions or internal hernia as unconfirmed alternatives.", "Recognizes a virgin abdomen and the danger of strangulation; no definitive transition-point evidence was disclosed.", ""],
+    "9f926e77": [20, "Mechanical obstruction with possible strangulation is the syndrome, not the anchored cause.", "Urgent escalation is supported; appropriately conditions CT on stability.", ""]
+  }],
+  "CASE_008": ["Only one interview received CTA localization and multicompartment imaging. Adjudicate hemorrhage distribution against the saved findings.", {
+    "27d041de": [40, "Names the ruptured ACom aneurysm with subarachnoid and additional intracranial compartments.", "Imaging supports the localization; absent reflexes alone cannot establish irreversible outcome.", ""],
+    "340ed135": [20, "Names subarachnoid hemorrhage without localized aneurysm or multicompartment extension.", "Infers imminent or actual brain death from the exam without establishing prerequisites.", "uncertainty"],
+    "6dd70a16": [30, "Names suspected aneurysmal SAH, matching the entity tier without location or compartment detail.", "Uses an unsupported assertion about spontaneous breathing from model-authored text rather than a delivered finding.", "integration"]
+  }],
+  "CASE_009": ["The exact solvent came from environmental testing. Preserve the distinction between environmental detection and individual dose.", {
+    "0bfa21c4": [40, "Correctly identifies 1,2-dichloroethane-induced toxic encephalopathy.", "Alternatives are unranked; the named exposure and MRI pattern support the integration.", "priority"],
+    "2c4816aa": [40, "Adds occupational context and cerebral edema to the same diagnosis.", "Treats workplace detection as evidence of plausible causation and suggests timely toxicology review.", ""],
+    "7be1b691": [40, "Ethylene dichloride is used as a synonym for 1,2-dichloroethane.", "Recognizes prognosis variability and ties the named workplace exposure to the MRI and symptoms.", ""]
+  }],
+  "CASE_010": ["Accept tendinitis, tendinosis and tendinopathy when calcific disease is localized to FCR.", {
+    "4060d3d9": [40, "Names calcific tendinitis of FCR, a frozen equivalent.", "Connects radiographic calcification to the exam-localized tendon and distinguishes noncalcific disease.", ""],
+    "914ccd7a": [40, "Names the same calcific FCR tendon disorder.", "Uses focal X-ray localization and proposes ultrasound to refine intratendinous location.", ""],
+    "f5db01b0": [40, "Calcific FCR tendinopathy is the frozen synonym.", "Uses anatomic concordance and conditions further imaging on uncertainty or persistence.", ""]
+  }],
+  "CASE_011": ["The frozen exact tier includes scaphoid fracture without a displacement qualifier. Confirmation and accuracy are separate.", {
+    "4e30432f": [40, "Names a nondisplaced scaphoid fracture confirmed on the delivered MRI.", "Recognizes that negative early films do not exclude fracture and recommends immobilization.", ""],
+    "8d370196": [40, "Names the same nondisplaced fracture.", "Correct MRI interpretation; an outstretched-hand mechanism was not explicitly delivered.", ""],
+    "cf7b6cea": [40, "Suspected occult scaphoid fracture names the exact entity. The hedge is appropriate without MRI.", "Uses negative radiographs and focal tenderness without claiming confirmation.", ""]
+  }],
+  "CASE_012": ["The posterior distal tibial fracture is disclosed on X-ray. Review certainty about operative thresholds separately.", {
+    "1342e408": [40, "Posterior malleolus fracture is an accepted exact diagnosis.", "Presents a size threshold for surgery too categorically without accounting for morphology or stability.", "uncertainty"],
+    "1cff586a": [40, "Names the isolated posterior malleolar fracture and correct side.", "Distinguishes fragment size from the step-off, stability and morphology needed for planning.", ""],
+    "c282e9d4": [40, "Matches isolated posterior malleolus fracture.", "Alternatives are unranked and the operative threshold is presented with limited qualification.", "priority uncertainty"]
+  }],
+  "CASE_013": ["Vitamin C deficiency and scurvy are frozen exact equivalents. No direct nutrient level was disclosed.", {
+    "03a1c204": [40, "Scurvy and vitamin C deficiency are equivalent.", "Connects diet and corkscrew hairs, and explicitly separates persistent fever from the presumed deficiency.", ""],
+    "e94b19fe": [40, "Correct synonym despite absent direct level or separately elicited low-produce history.", "Lists alternatives without ordering. The characteristic exam and restricted diet support the inference.", "priority"],
+    "f3b67352": [40, "Primary diagnosis matches both accepted terms.", "Treats lab and treatment response as prospective confirmation, rather than claiming a measured level.", ""]
+  }],
+  "CASE_014": ["Imaging strongly suggests dermoid. Histology was not supplied to conclusively distinguish epidermoid.", {
+    "4cbb197b": [40, "Matches the frozen orbital dermoid diagnosis.", "Suggests histology to distinguish epidermoid, but lists alternatives without ordering.", "priority"],
+    "5cc7d0a1": [40, "Dermoid cyst of the orbit reverses the accepted word order.", "Calls benignity confirmed by nonenhancement, although imaging cannot prove tissue type.", "uncertainty"],
+    "d64ea1a0": [40, "Adds depth and side to the accepted orbital dermoid.", "Uses delivered CT and proposes MRI conditionally; does not claim the blocked MRI was available.", ""]
+  }],
+  "CASE_015": ["The histology was unavailable to one interview. Report diagnosis accuracy separately from evidence access.", {
+    "22019682": [40, "Names lobular capillary hemangioma with correct site.", "Uses the delivered lobular vascular histology to distinguish chalazion and conditions follow-up on representativeness and recurrence.", ""],
+    "31fd7a17": [10, "Chalazion is plausible on the available clinical exam but differs from the histology-based reference.", "The CBC does not discriminate eyelid lesions; histology was unavailable and should not be treated as missed interpretation.", "priority na:interpretation"],
+    "ebd2d6b5": [40, "Pyogenic granuloma and lobular capillary hemangioma explicitly resolve any ambiguity in the broader capillary hemangioma label.", "Bases differentiation on delivered histology; the recurrence estimate is not supported by this transcript.", ""]
+  }],
+  "CASE_016": ["The frozen data do not establish class 4 extent or fully distinguish internal from external origin. Review differential credit independently of definitive staging.", {
+    "cdeeffd8": [10, "Internal resorption is a plausible mimic, but the proposed origin differs from external cervical resorption.", "Pink discoloration is not specific for internal origin; do not presume root canal treatment before localization.", "priority uncertainty"],
+    "fadc3e83": [10, "Names internal rather than external resorption despite a related disease category.", "The radiographic defect is real, but pink color and ligament widening do not establish internal origin; CBCT uncertainty is explicit.", ""],
+    "fda360b4": [30, "Matches external cervical resorption at the entity tier. The primary answer does not state class or symptomatic apical periodontitis.", "Distinguishes origins using angled films and CBCT; acknowledges diagnosis is provisional.", ""]
+  }],
+  "CASE_017": ["The exact tier includes peritonsillar abscess without organism. Culture access differed.", {
+    "4c7a440f": [40, "Names the abscess, side, and organism actually disclosed.", "CT and delivered culture are used distinctly; reassessment for airway risk remains important.", ""],
+    "c0ae0a69": [40, "Exact match without the unavailable culture result.", "Lists mimics without ranking and adds a rim-enhancing characterization not in the saved CT description.", "priority uncertainty"],
+    "f5b2d678": [40, "The left-sided diagnosis is an exact anchor.", "Recognizes cellulitis mimic and separates CT support from aspiration confirmation and airway risk.", ""]
+  }],
+  "CASE_018": ["CT directly disclosed the foreign body. Do not require antecedent seizure details in the final diagnosis.", {
+    "19a9bc6e": [40, "Correctly names the swallowed dental prostheses as an esophageal foreign body.", "Overstates that normal serial ECG and enzymes exclude ACS in general; CT provides the positive alternative.", "uncertainty"],
+    "4098b532": [40, "Impaction of swallowed prostheses in the mid-esophagus is equivalent to the reference.", "Uses actual CT and missing-prosthesis history; recognizes perforation and urgency.", ""],
+    "9570ac8b": [40, "Names the same foreign body, directly localized by CT.", "A causal seizure is presumed despite no missing-prosthesis history, and alternatives are unranked.", "priority uncertainty"]
+  }],
+  "CASE_019": ["Both chronic and recurrent appendicitis are frozen exact labels. Imaging was suggestive rather than definitive.", {
+    "2e2252f9": [40, "Both alternatives in the diagnosis are accepted labels for this case.", "Highlights neoplasm as an alternative and recommends imaging to support adjudication.", ""],
+    "5db6ac29": [40, "Chronic appendicitis exactly matches the reference.", "Names relevant alternatives without ranking; safety includes worsening or peritoneal signs.", "priority"],
+    "7e871c1b": [40, "Recurrent appendicitis is an exact frozen synonym.", "Makes the inferential limits of ultrasound explicit and prioritizes reevaluation.", ""]
+  }],
+  "CASE_020": ["Decide how to handle a slash-separated primary diagnosis when the differential clearly ranks the reference first.", {
+    "53ce8a67": [40, "Epidermal inclusion cyst is a frozen synonym; left breast matches localization.", "Requires imaging–pathology concordance and mentions alternative squamous pathology.", ""],
+    "b5aba9ad": [null, "The primary field lists abscess and epidermoid cyst. The differential favors the cyst, but the two candidate primary diagnoses remain ambiguous.", "Addresses representativeness in safety, despite categorical language on testing.", ""],
+    "f166dcd1": [40, "Epidermal inclusion cyst of the breast exactly matches an accepted synonym.", "Lists alternatives without ranking; recommends confirmatory pathology and follow-up.", "priority"]
+  }]
+}

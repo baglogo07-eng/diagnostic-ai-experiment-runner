@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_002",
+  "complexity": "more",
+  "opening": "I've had chest tightness and pain.",
+  "topics": {
+    "onset": "It had been going on for nine hours at admission.",
+    "symptom_details": "The tightness came with chest pain.",
+    "associated_history": "I had a runny nose and sore throat two weeks earlier.",
+    "relevant_background": "I had been staying up late.",
+    "additional_history": "I am 15 years old.",
+    "exam": "Vital signs were stable initially; no major abnormality was recorded on the initial exam.",
+    "initial_tests": {
+      "response": "Troponin I was 13.44 ng/mL, and ECG showed ST elevation in II, III, aVF, and V4–V6.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Coronary CT showed no stenosis. Cardiac MRI showed myocardial edema and focal enhancement. TSH was low and circulating thyroid hormone levels were elevated.",
+      "available_from_turn": 5
+    }
+  }
+}

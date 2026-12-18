@@ -1,0 +1,2 @@
+case,model,error
+CASE_013,Gemini,gemini failed after 1 attempts (network error or timeout)

@@ -1,0 +1,57 @@
+[
+  {
+    "case_id": "fictional-01",
+    "complexity": "less",
+    "opening": "I have a pounding headache on one side.",
+    "topics": {
+      "onset": "It built up over an hour yesterday.",
+      "associated symptoms": "Bright light makes it feel worse, and I feel nauseated.",
+      "prior episodes": "I have had two similar headaches that went away after resting.",
+      "recent_illness": "I had a runny nose and sore throat last week.",
+      "lab_results": {
+        "response": "The fictional lab report lists hemoglobin as 13 g/dL.",
+        "available_from_turn": 3
+      },
+      "imaging_results": {
+        "response": "The fictional scan report notes no acute findings.",
+        "available_from_turn": 4
+      }
+    },
+    "topic_aliases": {
+      "onset": [
+        "when did it start",
+        "symptom timing",
+        "history"
+      ],
+      "prior episodes": [
+        "history",
+        "have you had this before"
+      ],
+      "recent_illness": [
+        "recent infection",
+        "viral illness",
+        "respiratory symptoms",
+        "Have you been sick recently?"
+      ],
+      "lab_results": [
+        "blood work",
+        "lab report"
+      ],
+      "imaging_results": [
+        "scan results",
+        "imaging report"
+      ]
+    }
+  },
+  {
+    "case_id": "fictional-02",
+    "complexity": "more",
+    "opening": "My hands shake, and lately I feel hot even when everyone else is comfortable.",
+    "topics": {
+      "onset": "It started gradually about six weeks ago.",
+      "associated symptoms": "My heart races sometimes and I have lost weight despite eating more.",
+      "medications": "I take a daily allergy tablet.",
+      "family history": "My mother had a thyroid condition."
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_010",
+  "complexity": "less",
+  "opening": "My right wrist has been hurting.",
+  "topics": {
+    "onset": "It started gradually about six months ago.",
+    "symptom_details": "Activity makes it worse, and it also hurts at night.",
+    "associated_history": "There is a tender lump near the wrist.",
+    "relevant_background": "I have had shoulder problems and prior shoulder arthroscopy.",
+    "additional_history": "I have hypertension and high cholesterol.",
+    "exam": "A tender lump was felt over the flexor carpi radialis near the distal radius. Volar flexion was reduced and neurovascular examination was normal.",
+    "initial_tests": {
+      "response": "Wrist radiographs showed a calcific focus at the flexor carpi radialis level.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Blood tests were unremarkable.",
+      "available_from_turn": 5
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_006",
+  "complexity": "more",
+  "opening": "My child has a fever, sore mouth, and red eyes.",
+  "topics": {
+    "onset": "The fever lasted three days and the eye symptoms four days.",
+    "symptom_details": "There was a persistent cough for a week.",
+    "associated_history": "Sore throat and difficulty swallowing started two days before admission.",
+    "relevant_background": "Mouth sores and rash were present the day before admission, and she refused food and drink.",
+    "additional_history": "No family members had signs of infection.",
+    "exam": "There were oral erosions, bilateral conjunctivitis, scattered papules, and painful neck swelling.",
+    "initial_tests": {
+      "response": "Serum amylase was elevated. Ultrasound showed bilateral submandibular gland inflammation.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Chest imaging showed interstitial thickening and pleural fluid. A throat swab was positive for Mycoplasma pneumoniae by PCR, with corresponding IgM.",
+      "available_from_turn": 5
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_018",
+  "complexity": "less",
+  "opening": "I have mild chest pain that won't go away.",
+  "topics": {
+    "onset": "The pain has been constant for three days.",
+    "symptom_details": "It is in the middle of the chest and not related to exertion or breathing.",
+    "associated_history": "There has been no shortness of breath, nausea, or vomiting.",
+    "relevant_background": "I have epilepsy and take valproate.",
+    "additional_history": "I noticed my dental prostheses were missing after a recent seizure.",
+    "exam": "Vital signs were stable, with normal cardiac and lung examinations.",
+    "initial_tests": {
+      "response": "Serial ECGs and cardiac enzyme tests were normal.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Chest CT showed three dental prostheses in the middle portion of the esophagus.",
+      "available_from_turn": 5
+    }
+  }
+}

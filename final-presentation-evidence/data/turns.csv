@@ -1,0 +1,19 @@
+model,turns,classification,count
+OpenAI,5,Correct,1
+OpenAI,6,Correct,1
+OpenAI,8,Correct,1
+OpenAI,9,Correct,3
+OpenAI,10,Correct,10
+OpenAI,10,Partially Correct,4
+Claude,9,Correct,5
+Claude,10,Correct,10
+Claude,10,Partially Correct,5
+Gemini,5,Correct,1
+Gemini,6,Correct,2
+Gemini,7,Correct,2
+Gemini,7,Partially Correct,1
+Gemini,8,Correct,4
+Gemini,9,Correct,3
+Gemini,9,Partially Correct,3
+Gemini,10,Correct,1
+Gemini,10,Partially Correct,3

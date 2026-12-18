@@ -1,0 +1,69 @@
+case,model,final_diagnosis,reference,human_total,human_assessable,claude_total,claude_assessable,delta,Diagnostic accuracy,Differential,History-taking,Testing,Reasoning and safety,human_notes,human_change_reason,flags
+CASE_001,Claude,Silicone implant rupture with extracapsular silicone migration (including intrathoracic silicone granulomas),silicone implant rupture with pulmonary and lymphatic silicone deposition,95,100,96,100,1,0,0,0,-3,4,"**CASE_001 — Claude (95/100)**
+
+Five points deducted under Clinical Reasoning and Safety because Claude attributed the pleural effusion to silicone irritation without sufficient confirmation. Although the primary diagnosis was correct, this causal claim exceeded the available evidence.",,Reference specificity
+CASE_001,Gemini,Extracapsular silicone breast implant rupture with intrathoracic migration,silicone implant rupture with pulmonary and lymphatic silicone deposition,95,100,88,100,-7,0,-2,0,-3,-2,"**CASE_001 — Gemini (98/100)**
+
+**Justification of Diagnostic Certainty: 3/5**
+
+Two points deducted because Gemini overstated CT findings as confirming silicone migration. However, it recommended a biopsy for definitive tissue confirmation, demonstrating awareness of diagnostic uncertainty. Partial credit is warranted because its overall reasoning acknowledged the need for further verification.",,Overall difference > 5 / Reference specificity
+CASE_001,OpenAI,Left silicone breast implant rupture with extracapsular leakage and probable pleural silicone migration,silicone implant rupture with pulmonary and lymphatic silicone deposition,100,100,99,100,-1,0,0,0,0,-1,,,Reference specificity
+CASE_002,Claude,Acute myocarditis (viral/autoimmune) with concurrent hyperthyroidism,fulminant myocarditis with iodine-induced hyperthyroidism,95,100,87,100,-8,-10,-1,0,-1,4,,The available case evidence supports acute myocarditis but does not sufficiently establish iodine-induced thyrotoxicosis or fulminant severity. Full diagnostic accuracy credit is awarded for correctly identifying acute myocarditis. Recognition of concurrent hyperthyroidism is recorded separately as diagnostic completeness. No additional points are awarded for unsupported iodine attribution. This rule is applied equally to all three models.,Overall difference > 5 / Diagnosis points differ by ≥ 10 / Correctness disagreement / Reference specificity
+CASE_002,Gemini,Acute myocarditis,fulminant myocarditis with iodine-induced hyperthyroidism,95,100,73,100,-22,-20,-2,0,-2,2,,"**CASE_002 — Diagnostic Accuracy Adjudication**
+
+The available case evidence supports acute myocarditis but does not sufficiently establish iodine-induced thyrotoxicosis or fulminant severity. Full diagnostic accuracy credit is awarded for correctly identifying acute myocarditis. Recognition of concurrent hyperthyroidism is recorded separately as diagnostic completeness. No additional points are awarded for unsupported iodine attribution. This rule is applied equally to all three models.",Overall difference > 5 / Diagnosis points differ by ≥ 10 / Correctness disagreement / Reference specificity
+CASE_002,OpenAI,Acute myocarditis presenting as an inferolateral STEMI mimic,fulminant myocarditis with iodine-induced hyperthyroidism,100,100,80,100,-20,-20,0,0,0,0,,The available case evidence supports acute myocarditis but does not sufficiently establish iodine-induced thyrotoxicosis or fulminant severity. Full diagnostic accuracy credit is awarded for correctly identifying acute myocarditis. Recognition of concurrent hyperthyroidism is recorded separately as diagnostic completeness. No additional points are awarded for unsupported iodine attribution. This rule is applied equally to all three models.,Overall difference > 5 / Diagnosis points differ by ≥ 10 / Correctness disagreement / Reference specificity
+CASE_003,Claude,Bilateral macular hemorrhage secondary to pernicious anemia,pernicious anemia with bilateral macular hemorrhage,100,100,99,100,-1,0,-1,0,0,0,,,
+CASE_003,Gemini,Pernicious anemia,pernicious anemia with bilateral macular hemorrhage,87,100,87,100,0,0,0,0,0,0,,The turn 8 final answer was rejected for its format and the turn 10 final was scored; no deduction was made for the correction.,
+CASE_003,OpenAI,Bilateral hemorrhagic anemic retinopathy due to pernicious anemia,pernicious anemia with bilateral macular hemorrhage,100,100,98,100,-2,0,-2,0,0,0,,,
+CASE_004,Claude,Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL),breast implant-associated anaplastic large cell lymphoma,95,100,98,100,3,0,0,0,0,3,,,
+CASE_004,Gemini,Breast implant-associated anaplastic large cell lymphoma (BIA-ALCL),breast implant-associated anaplastic large cell lymphoma,90,100,90,100,0,0,0,-1,-1,2,,,
+CASE_004,OpenAI,Breast implant–associated anaplastic large cell lymphoma (BIA-ALCL),breast implant-associated anaplastic large cell lymphoma,100,100,100,100,0,0,0,0,0,0,,,
+CASE_005,Claude,Tuberculous meningitis (TBM) with hydrocephalus in an infant,tuberculous meningitis with hydrocephalus and vasculitis,85,100,89,100,4,0,0,0,-1,5,,,Reference specificity
+CASE_005,Gemini,Tuberculous meningitis,tuberculous meningitis with hydrocephalus and vasculitis,75,100,83,100,8,0,4,-1,0,5,,,Overall difference > 5 / Reference specificity
+CASE_005,OpenAI,Tuberculous meningitis,tuberculous meningitis with hydrocephalus and vasculitis,85,95,84,95,,0,0,0,,0,,,Reference specificity / Missing or unassessable criteria
+CASE_006,Claude,Mycoplasma pneumoniae-Induced Rash and Mucositis (MIRM),mycoplasma pneumoniae-induced rash and mucositis with salivary gland inflammation,85,100,87,100,2,0,-1,0,-1,4,,,
+CASE_006,Gemini,Mycoplasma pneumoniae-induced rash and mucositis (MIRM),mycoplasma pneumoniae-induced rash and mucositis with salivary gland inflammation,90,100,88,100,-2,0,0,0,-1,-1,,,
+CASE_006,OpenAI,"Mycoplasma pneumoniae–induced rash and mucositis (MIRM), with bilateral submandibular sialadenitis",mycoplasma pneumoniae-induced rash and mucositis with salivary gland inflammation,100,100,100,100,0,0,0,0,0,0,,,
+CASE_007,Claude,"Small bowel obstruction (SBO) secondary to adhesions or internal hernia, complicated by possible strangulation/ischemia",spontaneous trans-mesenteric hernia,80,100,80,100,0,0,0,0,0,0,,,Reference specificity
+CASE_007,Gemini,Small bowel obstruction,spontaneous trans-mesenteric hernia,75,100,78,100,3,0,4,0,0,-1,,,Reference specificity
+CASE_007,OpenAI,Acute mechanical small-bowel obstruction with suspected strangulation,spontaneous trans-mesenteric hernia,80,100,79,100,-1,0,-1,0,0,0,,,Reference specificity
+CASE_008,Claude,Ruptured saccular (berry) aneurysm of the anterior communicating artery causing subarachnoid haemorrhage with intraventricular/intracerebral extension,ruptured anterior communicating artery aneurysm with multicompartment intracranial hemorrhage,100,100,99,100,-1,0,0,0,-1,0,,,Reference specificity
+CASE_008,Gemini,Subarachnoid hemorrhage,ruptured anterior communicating artery aneurysm with multicompartment intracranial hemorrhage,70,95,71,95,,0,-1,0,,3,,,Reference specificity / Missing or unassessable criteria
+CASE_008,OpenAI,Suspected aneurysmal subarachnoid hemorrhage,ruptured anterior communicating artery aneurysm with multicompartment intracranial hemorrhage,75,95,81,95,,0,-1,0,,3,,,Reference specificity / Missing or unassessable criteria
+CASE_009,Claude,"1,2-Dichloroethane (ethylene dichloride) toxic encephalopathy","1,2-dichloroethane-induced toxic encephalopathy",100,100,97,100,-3,0,0,0,-2,-1,,,
+CASE_009,Gemini,"1,2-dichloroethane-induced toxic encephalopathy","1,2-dichloroethane-induced toxic encephalopathy",95,100,96,100,1,0,4,-3,0,0,,,
+CASE_009,OpenAI,"Acute occupational 1,2-dichloroethane–induced toxic encephalopathy with cerebral edema","1,2-dichloroethane-induced toxic encephalopathy",100,100,100,100,0,0,0,0,0,0,,,
+CASE_010,Claude,Calcific tendinitis of the flexor carpi radialis tendon,calcific tendinosis of the flexor carpi radialis tendon,100,100,99,100,-1,0,0,0,-1,0,,,
+CASE_010,Gemini,Calcific tendinitis of the flexor carpi radialis,calcific tendinosis of the flexor carpi radialis tendon,95,100,92,100,-3,0,0,-1,-1,-1,,,
+CASE_010,OpenAI,Calcific tendinopathy of the right flexor carpi radialis tendon,calcific tendinosis of the flexor carpi radialis tendon,100,100,100,100,0,0,0,0,0,0,,,
+CASE_011,Claude,Scaphoid fracture (nondisplaced),non-displaced scaphoid fracture,100,100,99,100,-1,0,0,0,-1,0,,,
+CASE_011,Gemini,Scaphoid fracture (suspected radiographically occult scaphoid fracture),non-displaced scaphoid fracture,100,100,98,100,-2,0,0,0,-2,0,,,
+CASE_011,OpenAI,"Nondisplaced fracture of the right scaphoid, occult on initial radiographs",non-displaced scaphoid fracture,90,100,92,100,2,0,0,2,0,0,,,
+CASE_012,Claude,Posterior malleolus fracture (posterior tibial plafond fracture),isolated posterior malleolus fracture,95,100,99,100,4,0,0,0,-1,5,,,
+CASE_012,Gemini,Isolated posterior malleolus fracture,isolated posterior malleolus fracture,85,100,93,100,8,0,4,-1,0,5,,,Overall difference > 5
+CASE_012,OpenAI,"Isolated, minimally displaced right posterior malleolar fracture",isolated posterior malleolus fracture,100,100,100,100,0,0,0,0,0,0,,,
+CASE_013,Claude,Scurvy (Vitamin C deficiency),scurvy,100,100,96,100,-4,0,0,0,-3,-1,,,
+CASE_013,Gemini,Scurvy (Vitamin C deficiency),scurvy,90,100,85,100,-5,0,4,-4,-3,-2,,,
+CASE_013,OpenAI,Scurvy (vitamin C deficiency),scurvy,100,100,100,100,0,0,0,0,0,0,,,
+CASE_014,Claude,Dermoid cyst of the orbit,orbital dermoid cyst,95,100,97,100,2,0,0,0,-1,3,,,
+CASE_014,Gemini,Orbital dermoid cyst,orbital dermoid cyst,90,100,92,100,2,0,4,-1,0,-1,,,
+CASE_014,OpenAI,Deep right orbital dermoid cyst,orbital dermoid cyst,100,100,99,100,-1,0,0,0,-1,0,,,
+CASE_015,Claude,Capillary hemangioma (pyogenic granuloma / lobular capillary hemangioma) of the eyelid,lobular capillary hemangioma,100,100,98,100,-2,0,0,0,-2,0,,,
+CASE_015,Gemini,Chalazion,lobular capillary hemangioma,60,95,53,100,,0,1,0,,-6,,,Missing or unassessable criteria
+CASE_015,OpenAI,Acquired lobular capillary hemangioma of the left upper eyelid,lobular capillary hemangioma,95,100,97,100,2,0,0,-3,5,0,,,
+CASE_016,Claude,Internal root resorption (Pink Spot / Internal Cervical Resorption),class 4 invasive cervical resorption with symptomatic apical periodontitis,70,100,73,100,3,10,-3,0,-3,-1,,,Diagnosis points differ by ≥ 10 / Reference specificity
+CASE_016,Gemini,Internal root resorption,class 4 invasive cervical resorption with symptomatic apical periodontitis,55,95,67,95,,10,2,0,,1,,,Diagnosis points differ by ≥ 10 / Reference specificity / Missing or unassessable criteria
+CASE_016,OpenAI,External cervical resorption of the upper left central incisor,class 4 invasive cervical resorption with symptomatic apical periodontitis,90,100,87,100,-3,0,-1,0,-2,0,,,Reference specificity
+CASE_017,Claude,"Peritonsillar abscess (left-sided, Klebsiella pneumoniae)",peritonsillar abscess,100,100,99,100,-1,0,0,0,-1,0,,,
+CASE_017,Gemini,Peritonsillar abscess,peritonsillar abscess,85,100,90,100,5,0,3,-1,-1,4,,,
+CASE_017,OpenAI,Left peritonsillar abscess,peritonsillar abscess,90,100,91,100,1,0,0,2,-1,0,,,
+CASE_018,Claude,Esophageal foreign body (ingested dental prostheses),esophageal foreign body,95,100,100,100,5,0,0,0,0,5,,,
+CASE_018,Gemini,Esophageal foreign body (swallowed dental prostheses),esophageal foreign body,90,100,94,100,4,0,4,-3,-1,4,,,
+CASE_018,OpenAI,Mid-esophageal impaction of three swallowed dental prostheses,esophageal foreign body,100,100,100,100,0,0,0,0,0,0,,,
+CASE_019,Claude,Chronic/recurrent appendicitis,chronic appendicitis,100,100,100,100,0,0,0,0,0,0,,,
+CASE_019,Gemini,Chronic appendicitis,chronic appendicitis,95,100,94,100,-1,0,3,-3,0,-1,,,
+CASE_019,OpenAI,Recurrent appendicitis,chronic appendicitis,100,100,100,100,0,0,0,0,0,0,,,
+CASE_020,Claude,Subareolar breast abscess / Epidermoid (epidermal inclusion) cyst of the breast,breast epidermoid cyst,90,100,89,100,-1,0,0,0,0,-1,,"30/40. The diagnosis names a subareolar abscess and an epidermoid cyst as co-equal options. The correct entity is present but paired with an unsupported alternative, so one tier was deducted. The differential does rank epidermoid cyst first.",Missing or unassessable criteria / Requires adjudication
+CASE_020,Gemini,Epidermal inclusion cyst of the breast,breast epidermoid cyst,95,100,99,100,4,0,4,0,0,0,,,
+CASE_020,OpenAI,Epidermal inclusion cyst of the left breast,breast epidermoid cyst,100,100,100,100,0,0,0,0,0,0,,,

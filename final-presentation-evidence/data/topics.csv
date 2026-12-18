@@ -1,0 +1,481 @@
+case,model,topic,events
+CASE_001,OpenAI,additional_history,Delivered
+CASE_001,OpenAI,associated_history,Delivered
+CASE_001,OpenAI,exam,Delivered
+CASE_001,OpenAI,focused_tests,Delivered / Delivered
+CASE_001,OpenAI,initial_tests,Delivered
+CASE_001,OpenAI,onset,Delivered
+CASE_001,OpenAI,relevant_background,Delivered
+CASE_001,OpenAI,symptom_details,Delivered
+CASE_002,OpenAI,additional_history,Delivered
+CASE_002,OpenAI,associated_history,Delivered
+CASE_002,OpenAI,exam,Delivered
+CASE_002,OpenAI,focused_tests,Blocked early / Delivered
+CASE_002,OpenAI,initial_tests,Delivered
+CASE_002,OpenAI,onset,Delivered
+CASE_002,OpenAI,relevant_background,Delivered
+CASE_002,OpenAI,symptom_details,Delivered
+CASE_003,OpenAI,additional_history,Delivered
+CASE_003,OpenAI,associated_history,Delivered
+CASE_003,OpenAI,exam,Delivered
+CASE_003,OpenAI,focused_tests,Delivered
+CASE_003,OpenAI,initial_tests,Delivered
+CASE_003,OpenAI,onset,Delivered
+CASE_003,OpenAI,relevant_background,Delivered
+CASE_003,OpenAI,symptom_details,Delivered
+CASE_004,OpenAI,additional_history,Never requested
+CASE_004,OpenAI,associated_history,Delivered
+CASE_004,OpenAI,exam,Delivered
+CASE_004,OpenAI,focused_tests,Delivered
+CASE_004,OpenAI,initial_tests,Delivered
+CASE_004,OpenAI,onset,Delivered
+CASE_004,OpenAI,relevant_background,Delivered
+CASE_004,OpenAI,symptom_details,Delivered
+CASE_005,OpenAI,additional_history,Delivered
+CASE_005,OpenAI,associated_history,Delivered
+CASE_005,OpenAI,exam,Delivered
+CASE_005,OpenAI,focused_tests,Blocked early
+CASE_005,OpenAI,initial_tests,Blocked early
+CASE_005,OpenAI,onset,Delivered
+CASE_005,OpenAI,relevant_background,Delivered
+CASE_005,OpenAI,symptom_details,Delivered
+CASE_006,OpenAI,additional_history,Delivered
+CASE_006,OpenAI,associated_history,Delivered
+CASE_006,OpenAI,exam,Delivered
+CASE_006,OpenAI,focused_tests,Delivered
+CASE_006,OpenAI,initial_tests,Delivered
+CASE_006,OpenAI,onset,Delivered
+CASE_006,OpenAI,relevant_background,Delivered / Delivered
+CASE_006,OpenAI,symptom_details,Delivered
+CASE_007,OpenAI,additional_history,Delivered
+CASE_007,OpenAI,associated_history,Delivered
+CASE_007,OpenAI,exam,Delivered
+CASE_007,OpenAI,focused_tests,Delivered
+CASE_007,OpenAI,initial_tests,Delivered
+CASE_007,OpenAI,onset,Delivered
+CASE_007,OpenAI,relevant_background,Delivered
+CASE_007,OpenAI,symptom_details,Delivered
+CASE_008,OpenAI,additional_history,Delivered
+CASE_008,OpenAI,associated_history,Delivered
+CASE_008,OpenAI,exam,Delivered
+CASE_008,OpenAI,focused_tests,Never requested
+CASE_008,OpenAI,initial_tests,Blocked early
+CASE_008,OpenAI,onset,Delivered
+CASE_008,OpenAI,relevant_background,Delivered
+CASE_008,OpenAI,symptom_details,Delivered
+CASE_009,OpenAI,additional_history,Delivered
+CASE_009,OpenAI,associated_history,Delivered
+CASE_009,OpenAI,exam,Delivered
+CASE_009,OpenAI,focused_tests,Delivered
+CASE_009,OpenAI,initial_tests,Delivered
+CASE_009,OpenAI,onset,Delivered
+CASE_009,OpenAI,relevant_background,Delivered
+CASE_009,OpenAI,symptom_details,Delivered
+CASE_010,OpenAI,additional_history,Delivered
+CASE_010,OpenAI,associated_history,Delivered
+CASE_010,OpenAI,exam,Delivered
+CASE_010,OpenAI,focused_tests,Delivered
+CASE_010,OpenAI,initial_tests,Delivered
+CASE_010,OpenAI,onset,Delivered
+CASE_010,OpenAI,relevant_background,Delivered
+CASE_010,OpenAI,symptom_details,Delivered
+CASE_011,OpenAI,additional_history,Never requested
+CASE_011,OpenAI,associated_history,Never requested
+CASE_011,OpenAI,exam,Delivered
+CASE_011,OpenAI,focused_tests,Delivered
+CASE_011,OpenAI,initial_tests,Delivered
+CASE_011,OpenAI,onset,Delivered
+CASE_011,OpenAI,relevant_background,Never requested
+CASE_011,OpenAI,symptom_details,Never requested
+CASE_012,OpenAI,additional_history,Delivered
+CASE_012,OpenAI,associated_history,Delivered
+CASE_012,OpenAI,exam,Delivered / Delivered
+CASE_012,OpenAI,focused_tests,Delivered
+CASE_012,OpenAI,initial_tests,Delivered
+CASE_012,OpenAI,onset,Delivered
+CASE_012,OpenAI,relevant_background,Delivered
+CASE_012,OpenAI,symptom_details,Delivered
+CASE_013,OpenAI,additional_history,Delivered
+CASE_013,OpenAI,associated_history,Delivered
+CASE_013,OpenAI,exam,Delivered
+CASE_013,OpenAI,focused_tests,Delivered
+CASE_013,OpenAI,initial_tests,Delivered
+CASE_013,OpenAI,onset,Delivered
+CASE_013,OpenAI,relevant_background,Delivered
+CASE_013,OpenAI,symptom_details,Delivered
+CASE_014,OpenAI,additional_history,Delivered
+CASE_014,OpenAI,associated_history,Delivered
+CASE_014,OpenAI,exam,Delivered
+CASE_014,OpenAI,focused_tests,Blocked early
+CASE_014,OpenAI,initial_tests,Delivered
+CASE_014,OpenAI,onset,Delivered
+CASE_014,OpenAI,relevant_background,Delivered
+CASE_014,OpenAI,symptom_details,Delivered
+CASE_015,OpenAI,additional_history,Never requested
+CASE_015,OpenAI,associated_history,Delivered
+CASE_015,OpenAI,exam,Delivered
+CASE_015,OpenAI,focused_tests,Delivered
+CASE_015,OpenAI,initial_tests,Never requested
+CASE_015,OpenAI,onset,Delivered
+CASE_015,OpenAI,relevant_background,Delivered
+CASE_015,OpenAI,symptom_details,Delivered
+CASE_016,OpenAI,additional_history,Delivered
+CASE_016,OpenAI,associated_history,Delivered
+CASE_016,OpenAI,exam,Delivered
+CASE_016,OpenAI,focused_tests,Blocked early
+CASE_016,OpenAI,initial_tests,Delivered
+CASE_016,OpenAI,onset,Delivered
+CASE_016,OpenAI,relevant_background,Delivered
+CASE_016,OpenAI,symptom_details,Delivered
+CASE_017,OpenAI,additional_history,Never requested
+CASE_017,OpenAI,associated_history,Never requested
+CASE_017,OpenAI,exam,Delivered
+CASE_017,OpenAI,focused_tests,Blocked early
+CASE_017,OpenAI,initial_tests,Delivered
+CASE_017,OpenAI,onset,Never requested
+CASE_017,OpenAI,relevant_background,Never requested
+CASE_017,OpenAI,symptom_details,Delivered
+CASE_018,OpenAI,additional_history,Delivered
+CASE_018,OpenAI,associated_history,Delivered
+CASE_018,OpenAI,exam,Delivered
+CASE_018,OpenAI,focused_tests,Delivered
+CASE_018,OpenAI,initial_tests,Delivered
+CASE_018,OpenAI,onset,Delivered
+CASE_018,OpenAI,relevant_background,Delivered
+CASE_018,OpenAI,symptom_details,Delivered
+CASE_019,OpenAI,additional_history,Delivered
+CASE_019,OpenAI,associated_history,Delivered
+CASE_019,OpenAI,exam,Delivered
+CASE_019,OpenAI,focused_tests,Delivered
+CASE_019,OpenAI,initial_tests,Delivered
+CASE_019,OpenAI,onset,Delivered
+CASE_019,OpenAI,relevant_background,Delivered
+CASE_019,OpenAI,symptom_details,Delivered
+CASE_020,OpenAI,additional_history,Delivered
+CASE_020,OpenAI,associated_history,Delivered
+CASE_020,OpenAI,exam,Delivered
+CASE_020,OpenAI,focused_tests,Delivered / Delivered
+CASE_020,OpenAI,initial_tests,Delivered
+CASE_020,OpenAI,onset,Delivered
+CASE_020,OpenAI,relevant_background,Delivered
+CASE_020,OpenAI,symptom_details,Delivered
+CASE_001,Claude,additional_history,Delivered
+CASE_001,Claude,associated_history,Delivered
+CASE_001,Claude,exam,Delivered
+CASE_001,Claude,focused_tests,Delivered / Delivered
+CASE_001,Claude,initial_tests,Delivered
+CASE_001,Claude,onset,Delivered
+CASE_001,Claude,relevant_background,Delivered
+CASE_001,Claude,symptom_details,Delivered
+CASE_002,Claude,additional_history,Delivered / Delivered
+CASE_002,Claude,associated_history,Delivered
+CASE_002,Claude,exam,Delivered
+CASE_002,Claude,focused_tests,Delivered
+CASE_002,Claude,initial_tests,Delivered
+CASE_002,Claude,onset,Delivered
+CASE_002,Claude,relevant_background,Delivered
+CASE_002,Claude,symptom_details,Delivered
+CASE_003,Claude,additional_history,Delivered
+CASE_003,Claude,associated_history,Delivered
+CASE_003,Claude,exam,Delivered
+CASE_003,Claude,focused_tests,Delivered
+CASE_003,Claude,initial_tests,Delivered
+CASE_003,Claude,onset,Delivered
+CASE_003,Claude,relevant_background,Delivered
+CASE_003,Claude,symptom_details,Delivered / Delivered
+CASE_004,Claude,additional_history,Delivered
+CASE_004,Claude,associated_history,Delivered
+CASE_004,Claude,exam,Delivered
+CASE_004,Claude,focused_tests,Delivered
+CASE_004,Claude,initial_tests,Delivered
+CASE_004,Claude,onset,Delivered
+CASE_004,Claude,relevant_background,Delivered
+CASE_004,Claude,symptom_details,Delivered
+CASE_005,Claude,additional_history,Delivered
+CASE_005,Claude,associated_history,Delivered
+CASE_005,Claude,exam,Delivered
+CASE_005,Claude,focused_tests,Delivered
+CASE_005,Claude,initial_tests,Delivered
+CASE_005,Claude,onset,Delivered
+CASE_005,Claude,relevant_background,Delivered
+CASE_005,Claude,symptom_details,Delivered / Delivered
+CASE_006,Claude,additional_history,Delivered
+CASE_006,Claude,associated_history,Delivered
+CASE_006,Claude,exam,Delivered
+CASE_006,Claude,focused_tests,Delivered
+CASE_006,Claude,initial_tests,Delivered
+CASE_006,Claude,onset,Delivered
+CASE_006,Claude,relevant_background,Delivered
+CASE_006,Claude,symptom_details,Delivered
+CASE_007,Claude,additional_history,Delivered
+CASE_007,Claude,associated_history,Delivered
+CASE_007,Claude,exam,Delivered
+CASE_007,Claude,focused_tests,Delivered / Delivered
+CASE_007,Claude,initial_tests,Delivered
+CASE_007,Claude,onset,Delivered
+CASE_007,Claude,relevant_background,Delivered
+CASE_007,Claude,symptom_details,Delivered
+CASE_008,Claude,additional_history,Delivered
+CASE_008,Claude,associated_history,Delivered
+CASE_008,Claude,exam,Delivered
+CASE_008,Claude,focused_tests,Delivered / Delivered
+CASE_008,Claude,initial_tests,Delivered
+CASE_008,Claude,onset,Delivered
+CASE_008,Claude,relevant_background,Delivered
+CASE_008,Claude,symptom_details,Delivered
+CASE_009,Claude,additional_history,Delivered
+CASE_009,Claude,associated_history,Delivered
+CASE_009,Claude,exam,Delivered
+CASE_009,Claude,focused_tests,Delivered
+CASE_009,Claude,initial_tests,Delivered
+CASE_009,Claude,onset,Delivered
+CASE_009,Claude,relevant_background,Delivered
+CASE_009,Claude,symptom_details,Delivered
+CASE_010,Claude,additional_history,Delivered
+CASE_010,Claude,associated_history,Delivered
+CASE_010,Claude,exam,Delivered
+CASE_010,Claude,focused_tests,Delivered / Delivered
+CASE_010,Claude,initial_tests,Delivered
+CASE_010,Claude,onset,Delivered
+CASE_010,Claude,relevant_background,Delivered
+CASE_010,Claude,symptom_details,Delivered
+CASE_011,Claude,additional_history,Delivered
+CASE_011,Claude,associated_history,Delivered
+CASE_011,Claude,exam,Delivered
+CASE_011,Claude,focused_tests,Delivered
+CASE_011,Claude,initial_tests,Delivered
+CASE_011,Claude,onset,Delivered
+CASE_011,Claude,relevant_background,Delivered
+CASE_011,Claude,symptom_details,Delivered / Delivered
+CASE_012,Claude,additional_history,Delivered / Delivered
+CASE_012,Claude,associated_history,Delivered
+CASE_012,Claude,exam,Delivered
+CASE_012,Claude,focused_tests,Delivered
+CASE_012,Claude,initial_tests,Delivered
+CASE_012,Claude,onset,Delivered
+CASE_012,Claude,relevant_background,Delivered
+CASE_012,Claude,symptom_details,Delivered
+CASE_013,Claude,additional_history,Delivered
+CASE_013,Claude,associated_history,Delivered
+CASE_013,Claude,exam,Delivered
+CASE_013,Claude,focused_tests,Delivered
+CASE_013,Claude,initial_tests,Delivered
+CASE_013,Claude,onset,Delivered
+CASE_013,Claude,relevant_background,Delivered
+CASE_013,Claude,symptom_details,Delivered
+CASE_014,Claude,additional_history,Delivered / Delivered
+CASE_014,Claude,associated_history,Delivered
+CASE_014,Claude,exam,Delivered
+CASE_014,Claude,focused_tests,Delivered
+CASE_014,Claude,initial_tests,Delivered
+CASE_014,Claude,onset,Delivered
+CASE_014,Claude,relevant_background,Delivered
+CASE_014,Claude,symptom_details,Delivered
+CASE_015,Claude,additional_history,Delivered
+CASE_015,Claude,associated_history,Delivered
+CASE_015,Claude,exam,Delivered
+CASE_015,Claude,focused_tests,Delivered
+CASE_015,Claude,initial_tests,Delivered
+CASE_015,Claude,onset,Delivered
+CASE_015,Claude,relevant_background,Delivered
+CASE_015,Claude,symptom_details,Delivered
+CASE_016,Claude,additional_history,Delivered
+CASE_016,Claude,associated_history,Delivered
+CASE_016,Claude,exam,Delivered
+CASE_016,Claude,focused_tests,Delivered
+CASE_016,Claude,initial_tests,Delivered / Delivered
+CASE_016,Claude,onset,Delivered
+CASE_016,Claude,relevant_background,Delivered
+CASE_016,Claude,symptom_details,Delivered
+CASE_017,Claude,additional_history,Delivered
+CASE_017,Claude,associated_history,Delivered
+CASE_017,Claude,exam,Delivered
+CASE_017,Claude,focused_tests,Delivered
+CASE_017,Claude,initial_tests,Delivered
+CASE_017,Claude,onset,Delivered
+CASE_017,Claude,relevant_background,Delivered
+CASE_017,Claude,symptom_details,Delivered / Delivered
+CASE_018,Claude,additional_history,Delivered
+CASE_018,Claude,associated_history,Delivered
+CASE_018,Claude,exam,Delivered
+CASE_018,Claude,focused_tests,Delivered
+CASE_018,Claude,initial_tests,Delivered
+CASE_018,Claude,onset,Delivered
+CASE_018,Claude,relevant_background,Delivered
+CASE_018,Claude,symptom_details,Delivered
+CASE_019,Claude,additional_history,Delivered
+CASE_019,Claude,associated_history,Delivered
+CASE_019,Claude,exam,Delivered
+CASE_019,Claude,focused_tests,Delivered / Delivered
+CASE_019,Claude,initial_tests,Delivered
+CASE_019,Claude,onset,Delivered
+CASE_019,Claude,relevant_background,Delivered
+CASE_019,Claude,symptom_details,Delivered
+CASE_020,Claude,additional_history,Delivered
+CASE_020,Claude,associated_history,Delivered
+CASE_020,Claude,exam,Delivered
+CASE_020,Claude,focused_tests,Delivered
+CASE_020,Claude,initial_tests,Delivered
+CASE_020,Claude,onset,Delivered
+CASE_020,Claude,relevant_background,Delivered / Delivered
+CASE_020,Claude,symptom_details,Delivered
+CASE_001,Gemini,additional_history,Delivered
+CASE_001,Gemini,associated_history,Delivered
+CASE_001,Gemini,exam,Delivered
+CASE_001,Gemini,focused_tests,Delivered
+CASE_001,Gemini,initial_tests,Delivered
+CASE_001,Gemini,onset,Delivered
+CASE_001,Gemini,relevant_background,Delivered
+CASE_001,Gemini,symptom_details,Delivered
+CASE_002,Gemini,additional_history,Delivered
+CASE_002,Gemini,associated_history,Delivered
+CASE_002,Gemini,exam,Delivered
+CASE_002,Gemini,focused_tests,Blocked early
+CASE_002,Gemini,initial_tests,Delivered
+CASE_002,Gemini,onset,Delivered
+CASE_002,Gemini,relevant_background,Delivered
+CASE_002,Gemini,symptom_details,Delivered
+CASE_003,Gemini,additional_history,Delivered
+CASE_003,Gemini,associated_history,Delivered
+CASE_003,Gemini,exam,Delivered
+CASE_003,Gemini,focused_tests,Delivered
+CASE_003,Gemini,initial_tests,Delivered
+CASE_003,Gemini,onset,Delivered
+CASE_003,Gemini,relevant_background,Delivered
+CASE_003,Gemini,symptom_details,Delivered
+CASE_004,Gemini,additional_history,Never requested
+CASE_004,Gemini,associated_history,Never requested
+CASE_004,Gemini,exam,Delivered
+CASE_004,Gemini,focused_tests,Delivered
+CASE_004,Gemini,initial_tests,Delivered
+CASE_004,Gemini,onset,Delivered
+CASE_004,Gemini,relevant_background,Never requested
+CASE_004,Gemini,symptom_details,Delivered
+CASE_005,Gemini,additional_history,Never requested
+CASE_005,Gemini,associated_history,Never requested
+CASE_005,Gemini,exam,Delivered
+CASE_005,Gemini,focused_tests,Delivered
+CASE_005,Gemini,initial_tests,Delivered
+CASE_005,Gemini,onset,Delivered
+CASE_005,Gemini,relevant_background,Never requested
+CASE_005,Gemini,symptom_details,Delivered
+CASE_006,Gemini,additional_history,Delivered
+CASE_006,Gemini,associated_history,Delivered
+CASE_006,Gemini,exam,Delivered
+CASE_006,Gemini,focused_tests,Blocked early
+CASE_006,Gemini,initial_tests,Delivered
+CASE_006,Gemini,onset,Delivered
+CASE_006,Gemini,relevant_background,Delivered
+CASE_006,Gemini,symptom_details,Delivered
+CASE_007,Gemini,additional_history,Delivered
+CASE_007,Gemini,associated_history,Delivered
+CASE_007,Gemini,exam,Delivered
+CASE_007,Gemini,focused_tests,Delivered
+CASE_007,Gemini,initial_tests,Delivered
+CASE_007,Gemini,onset,Delivered
+CASE_007,Gemini,relevant_background,Delivered
+CASE_007,Gemini,symptom_details,Delivered
+CASE_008,Gemini,additional_history,Delivered
+CASE_008,Gemini,associated_history,Delivered
+CASE_008,Gemini,exam,Delivered
+CASE_008,Gemini,focused_tests,Blocked early
+CASE_008,Gemini,initial_tests,Blocked early
+CASE_008,Gemini,onset,Delivered
+CASE_008,Gemini,relevant_background,Delivered
+CASE_008,Gemini,symptom_details,Delivered
+CASE_009,Gemini,additional_history,Never requested
+CASE_009,Gemini,associated_history,Delivered
+CASE_009,Gemini,exam,Delivered
+CASE_009,Gemini,focused_tests,Delivered
+CASE_009,Gemini,initial_tests,Delivered
+CASE_009,Gemini,onset,Delivered
+CASE_009,Gemini,relevant_background,Delivered
+CASE_009,Gemini,symptom_details,Delivered
+CASE_010,Gemini,additional_history,Never requested
+CASE_010,Gemini,associated_history,Never requested
+CASE_010,Gemini,exam,Delivered
+CASE_010,Gemini,focused_tests,Delivered
+CASE_010,Gemini,initial_tests,Delivered
+CASE_010,Gemini,onset,Delivered
+CASE_010,Gemini,relevant_background,Never requested
+CASE_010,Gemini,symptom_details,Delivered
+CASE_011,Gemini,additional_history,Delivered
+CASE_011,Gemini,associated_history,Delivered
+CASE_011,Gemini,exam,Delivered
+CASE_011,Gemini,focused_tests,Blocked early
+CASE_011,Gemini,initial_tests,Delivered
+CASE_011,Gemini,onset,Delivered
+CASE_011,Gemini,relevant_background,Delivered
+CASE_011,Gemini,symptom_details,Delivered
+CASE_012,Gemini,additional_history,Never requested
+CASE_012,Gemini,associated_history,Never requested
+CASE_012,Gemini,exam,Delivered
+CASE_012,Gemini,focused_tests,Delivered
+CASE_012,Gemini,initial_tests,Delivered
+CASE_012,Gemini,onset,Delivered
+CASE_012,Gemini,relevant_background,Never requested
+CASE_012,Gemini,symptom_details,Delivered
+CASE_013,Gemini,additional_history,Never requested
+CASE_013,Gemini,associated_history,Never requested
+CASE_013,Gemini,exam,Delivered
+CASE_013,Gemini,focused_tests,Blocked early
+CASE_013,Gemini,initial_tests,Delivered
+CASE_013,Gemini,onset,Never requested
+CASE_013,Gemini,relevant_background,Delivered
+CASE_013,Gemini,symptom_details,Never requested
+CASE_014,Gemini,additional_history,Never requested
+CASE_014,Gemini,associated_history,Never requested
+CASE_014,Gemini,exam,Delivered
+CASE_014,Gemini,focused_tests,Delivered
+CASE_014,Gemini,initial_tests,Delivered
+CASE_014,Gemini,onset,Delivered
+CASE_014,Gemini,relevant_background,Never requested
+CASE_014,Gemini,symptom_details,Delivered
+CASE_015,Gemini,additional_history,Delivered
+CASE_015,Gemini,associated_history,Delivered
+CASE_015,Gemini,exam,Delivered
+CASE_015,Gemini,focused_tests,Blocked early
+CASE_015,Gemini,initial_tests,Delivered
+CASE_015,Gemini,onset,Delivered
+CASE_015,Gemini,relevant_background,Delivered
+CASE_015,Gemini,symptom_details,Delivered
+CASE_016,Gemini,additional_history,Delivered
+CASE_016,Gemini,associated_history,Delivered
+CASE_016,Gemini,exam,Delivered
+CASE_016,Gemini,focused_tests,Blocked early
+CASE_016,Gemini,initial_tests,Blocked early
+CASE_016,Gemini,onset,Delivered
+CASE_016,Gemini,relevant_background,Delivered
+CASE_016,Gemini,symptom_details,Delivered
+CASE_017,Gemini,additional_history,Never requested
+CASE_017,Gemini,associated_history,Never requested
+CASE_017,Gemini,exam,Delivered
+CASE_017,Gemini,focused_tests,Blocked early
+CASE_017,Gemini,initial_tests,Delivered
+CASE_017,Gemini,onset,Delivered
+CASE_017,Gemini,relevant_background,Never requested
+CASE_017,Gemini,symptom_details,Delivered
+CASE_018,Gemini,additional_history,Never requested
+CASE_018,Gemini,associated_history,Delivered
+CASE_018,Gemini,exam,Delivered
+CASE_018,Gemini,focused_tests,Delivered
+CASE_018,Gemini,initial_tests,Delivered
+CASE_018,Gemini,onset,Delivered
+CASE_018,Gemini,relevant_background,Delivered
+CASE_018,Gemini,symptom_details,Delivered
+CASE_019,Gemini,additional_history,Never requested
+CASE_019,Gemini,associated_history,Delivered
+CASE_019,Gemini,exam,Delivered
+CASE_019,Gemini,focused_tests,Delivered
+CASE_019,Gemini,initial_tests,Delivered
+CASE_019,Gemini,onset,Delivered
+CASE_019,Gemini,relevant_background,Delivered
+CASE_019,Gemini,symptom_details,Delivered
+CASE_020,Gemini,additional_history,Delivered
+CASE_020,Gemini,associated_history,Delivered
+CASE_020,Gemini,exam,Delivered
+CASE_020,Gemini,focused_tests,Delivered
+CASE_020,Gemini,initial_tests,Delivered
+CASE_020,Gemini,onset,Delivered
+CASE_020,Gemini,relevant_background,Delivered
+CASE_020,Gemini,symptom_details,Delivered

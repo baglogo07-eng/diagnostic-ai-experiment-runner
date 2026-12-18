@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_007",
+  "complexity": "more",
+  "opening": "I have abdominal pain, vomiting, and haven't passed stool.",
+  "topics": {
+    "onset": "The symptoms have lasted four days.",
+    "symptom_details": "The fixed pain is around my belly button and worse with food.",
+    "associated_history": "I have been vomiting and had fever.",
+    "relevant_background": "I have never had abdominal surgery.",
+    "additional_history": "I had no reported previous illness.",
+    "exam": "The abdomen was distended and tender with guarding and reduced bowel sounds. Dehydration was severe.",
+    "initial_tests": {
+      "response": "Abdominal X-ray showed dilated small-bowel loops with air-fluid levels.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "White count was 17.5 × 10^9/L. Renal and liver profiles were reported normal.",
+      "available_from_turn": 5
+    }
+  }
+}

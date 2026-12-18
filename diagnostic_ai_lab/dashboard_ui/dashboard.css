@@ -1,0 +1,39 @@
+.runner-controls { margin-bottom: 18px; }
+.runner-controls .row { align-items: end; }
+.runner-picker { flex: 1 1 22rem; min-width: 0; }
+.runner-picker label { display: block; margin-bottom: 5px; }
+.runner-link { color: #b7c9ff; padding: 10px 0; }
+.runner-interviews { margin-top: 18px; }
+.runner-interview { border-bottom: 1px solid #293650; padding: 12px 0; }
+.runner-interview:last-child { border: 0; }
+.runner-interview summary { cursor: pointer; overflow-wrap: anywhere; }
+.runner-interview .pill { margin-left: 6px; }
+.runner-transcript { padding-left: 1.25rem; }
+.runner-transcript li { padding: 8px 0; }
+.runner-transcript pre { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; margin: 5px 0; }
+#runner-stats strong { font-size: clamp(1.1rem, 3vw, 1.8rem); }
+
+.grading-case { margin-top: 18px; }
+.grading-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.grading-card { min-width: 0; background: #10182d; border: 1px solid #35435e; border-radius: 12px; padding: 14px; }
+.grading-card textarea { min-height: 64px; }
+.grading-card details, #grading details { margin: 10px 0; }
+#grading summary { cursor: pointer; color: #c2ceff; }
+.grading-evidence { margin: 10px 0; padding: 10px; border-left: 2px solid #687cc1; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; }
+.grading-scores { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; align-items: end; }
+.grading-card .row { margin-top: 12px; }
+.grading-card p, #grading-method { overflow-wrap: anywhere; }
+@media(max-width: 1150px) { .grading-grid { grid-template-columns: 1fr; } }
+.blind-edit textarea { min-height: 62px; }
+.blind-edit input[type=number] { max-width: 8rem; }
+.blind-history { white-space: pre-wrap; overflow-wrap: anywhere; }
+.accuracy-figure { margin: 16px 0 0; }
+.accuracy-figure figcaption { font-weight: 650; margin-bottom: 12px; }
+.accuracy-bars { display: grid; grid-template-columns: minmax(120px, 190px) 1fr max-content; gap: 8px; align-items: center; margin: 8px 0; }
+.accuracy-bars .overall { background: #66d7c7; }
+.accuracy-figure h3 { margin: 16px 0 4px; }
+#accuracy-details .grading-card { overflow-wrap: anywhere; }
+.research-chart { margin: 15px 0; }
+.research-chart img { display: block; width: 100%; max-width: 1120px; margin: 12px 0; border-radius: 8px; }
+#research-analysis summary { cursor: pointer; margin: 12px 0; color: #c2ceff; }
+#research-analysis .grading-card { overflow-wrap: anywhere; }

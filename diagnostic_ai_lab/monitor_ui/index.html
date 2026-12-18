@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview monitor · Diagnostic AI Lab</title>
+  <link rel="stylesheet" href="/monitor.css">
+  <script src="/monitor.js" defer></script>
+</head>
+<body>
+  <header><span>Diagnostic AI Lab</span><span id="database"></span></header>
+  <main>
+    <h1>Interview monitor</h1>
+    <nav aria-label="Monitor view">
+      <button id="live-tab" aria-pressed="true">Live interviews</button>
+      <button id="saved-tab" aria-pressed="false">Saved interviews</button>
+    </nav>
+    <section id="live">
+      <div class="toolbar">
+        <label for="runs">Run</label>
+        <select id="runs"><option value="">Waiting for a run</option></select>
+        <button id="follow">Follow latest</button>
+      </div>
+      <p class="status" id="status" role="status">Waiting for the runner.</p>
+      <div id="feed" aria-label="Interview events"></div>
+    </section>
+    <section id="saved" hidden>
+      <div class="toolbar">
+        <label for="experiments">Experiment</label>
+        <select id="experiments"></select>
+        <button id="refresh">Refresh</button>
+      </div>
+      <p class="status" id="saved-status" role="status"></p>
+      <div id="transcripts"></div>
+    </section>
+  </main>
+</body>
+</html>

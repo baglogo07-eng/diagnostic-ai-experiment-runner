@@ -1,0 +1,46 @@
+model,source,classification,count,cases
+OpenAI,Codex original,Correct,15,20
+OpenAI,Codex original,Partially Correct,5,20
+OpenAI,Codex original,Incorrect,0,20
+OpenAI,Codex original,Requires Adjudication,0,20
+OpenAI,Codex original,,0,20
+OpenAI,Human approved,Correct,16,20
+OpenAI,Human approved,Partially Correct,4,20
+OpenAI,Human approved,Incorrect,0,20
+OpenAI,Human approved,Requires Adjudication,0,20
+OpenAI,Human approved,,0,20
+OpenAI,Claude independent,Correct,15,20
+OpenAI,Claude independent,Partially Correct,5,20
+OpenAI,Claude independent,Incorrect,0,20
+OpenAI,Claude independent,Requires Adjudication,0,20
+OpenAI,Claude independent,,0,20
+Claude,Codex original,Correct,14,20
+Claude,Codex original,Partially Correct,5,20
+Claude,Codex original,Incorrect,0,20
+Claude,Codex original,Requires Adjudication,1,20
+Claude,Codex original,,0,20
+Claude,Human approved,Correct,15,20
+Claude,Human approved,Partially Correct,5,20
+Claude,Human approved,Incorrect,0,20
+Claude,Human approved,Requires Adjudication,0,20
+Claude,Human approved,,0,20
+Claude,Claude independent,Correct,14,20
+Claude,Claude independent,Partially Correct,6,20
+Claude,Claude independent,Incorrect,0,20
+Claude,Claude independent,Requires Adjudication,0,20
+Claude,Claude independent,,0,20
+Gemini,Codex original,Correct,12,20
+Gemini,Codex original,Partially Correct,8,20
+Gemini,Codex original,Incorrect,0,20
+Gemini,Codex original,Requires Adjudication,0,20
+Gemini,Codex original,,0,20
+Gemini,Human approved,Correct,13,20
+Gemini,Human approved,Partially Correct,7,20
+Gemini,Human approved,Incorrect,0,20
+Gemini,Human approved,Requires Adjudication,0,20
+Gemini,Human approved,,0,20
+Gemini,Claude independent,Correct,12,20
+Gemini,Claude independent,Partially Correct,8,20
+Gemini,Claude independent,Incorrect,0,20
+Gemini,Claude independent,Requires Adjudication,0,20
+Gemini,Claude independent,,0,20

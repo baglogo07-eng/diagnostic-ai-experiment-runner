@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diagnostic-ai-lab"
+version = "0.1.0"
+description = "Reproducible simulated diagnostic interviews"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+diagnostic-ai-lab = "diagnostic_ai_lab.cli:main"
+
+[tool.setuptools]
+packages = ["diagnostic_ai_lab"]
+
+[tool.setuptools.package-data]
+diagnostic_ai_lab = ["round1_adjudications.json", "monitor_ui/*.html", "monitor_ui/*.css", "monitor_ui/*.js", "dashboard_ui/*.html", "dashboard_ui/*.css", "dashboard_ui/*.js"]

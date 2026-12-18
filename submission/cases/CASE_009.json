@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_009",
+  "complexity": "more",
+  "opening": "He has been nauseated and confused.",
+  "topics": {
+    "onset": "It started seven days earlier with nausea, vomiting, and mild dizziness.",
+    "symptom_details": "Memory loss, disorientation, and slurred speech followed.",
+    "associated_history": "I work in an industrial glue plant and noticed pungent odors in a poorly ventilated area.",
+    "relevant_background": "There was no reported fever, headache, limb weakness, or loss of consciousness.",
+    "additional_history": "There was no reported past medical illness.",
+    "exam": "There was dysarthria, poor recall and finger-to-nose dysmetria with normal strength and reflexes.",
+    "initial_tests": {
+      "response": "MRI showed symmetric signal changes and restricted diffusion at the cortico-medullary junction with dentate involvement.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "CSF opening pressure was elevated, but cell count, protein and glucose were normal. EEG showed increased slow-wave activity. Environmental testing detected high 1,2-dichloroethane levels in workplace materials.",
+      "available_from_turn": 5
+    }
+  }
+}

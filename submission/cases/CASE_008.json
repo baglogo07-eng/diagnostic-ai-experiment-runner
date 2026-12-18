@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_008",
+  "complexity": "more",
+  "opening": "She developed a severe headache and rapidly became unresponsive.",
+  "topics": {
+    "onset": "She deteriorated to coma within two hours.",
+    "symptom_details": "The first recorded symptom was a severe headache.",
+    "associated_history": "She has hypertension.",
+    "relevant_background": "No trauma was reported.",
+    "additional_history": "No smoking or drug use was reported.",
+    "exam": "On arrival GCS was recorded as 3T with non-reactive pupils and absent corneal, gag and cough reflexes.",
+    "initial_tests": {
+      "response": "Imaging showed blood in several intracranial compartments with midline shift and effacement of basal cisterns.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "CT angiography showed a 5 mm outpouching at the left anterior communicating artery.",
+      "available_from_turn": 5
+    }
+  }
+}

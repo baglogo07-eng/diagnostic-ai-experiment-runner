@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_014",
+  "complexity": "less",
+  "opening": "My child has trouble moving his right eye.",
+  "topics": {
+    "onset": "The limitation progressed slowly.",
+    "symptom_details": "There was no eye pain or inflammation.",
+    "associated_history": "There was no fever, infection, or trauma.",
+    "relevant_background": "His general health was unaffected.",
+    "additional_history": "He is five years old.",
+    "exam": "Right eye abduction was restricted, with no proptosis or visual impairment.",
+    "initial_tests": {
+      "response": "CT showed a well-defined extraconal mass in the superolateral orbit with smooth bone remodeling.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "MRI showed a nonenhancing cystic lesion without intracranial extension or optic nerve involvement.",
+      "available_from_turn": 5
+    }
+  }
+}

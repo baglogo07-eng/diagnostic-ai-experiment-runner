@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_011",
+  "complexity": "less",
+  "opening": "My right wrist hurts after an accident.",
+  "topics": {
+    "onset": "The pain began after I was struck by a car.",
+    "symptom_details": "I fell and slid along my right side.",
+    "associated_history": "The pain is localized to the wrist.",
+    "relevant_background": "No previous medical illness was reported.",
+    "additional_history": "I am nine years old.",
+    "exam": "There was lateral wrist swelling and anatomical snuffbox tenderness without deformity.",
+    "initial_tests": {
+      "response": "Initial wrist radiographs did not show a fracture.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "MRI showed a thin, nondisplaced fracture line in the carpal bone at the anatomical snuffbox.",
+      "available_from_turn": 5
+    }
+  }
+}

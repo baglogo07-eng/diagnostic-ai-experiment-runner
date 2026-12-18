@@ -1,0 +1,19 @@
+model,category,n,mean_difference,median_difference,mean_absolute_difference,exact
+OpenAI,Diagnostic accuracy,20,-1,0.0,1,19
+OpenAI,Differential,20,-0.25,0.0,0.25,16
+OpenAI,History-taking,20,0.05,0.0,0.35,17
+OpenAI,Testing,18,0.05555555555555555,0.0,0.5,14
+OpenAI,Reasoning and safety,20,0.1,0.0,0.2,18
+OpenAI,Overall,18,-1.2777777777777777,0.0,1.8333333333333333,9
+Claude,Diagnostic accuracy,20,0,0.0,1,18
+Claude,Differential,20,-0.3,0.0,0.3,16
+Claude,History-taking,20,0,0.0,0,20
+Claude,Testing,20,-1.1,-1.0,1.1,6
+Claude,Reasoning and safety,20,1.45,0.0,1.85,8
+Claude,Overall,20,0.05,-0.5,2.35,2
+Gemini,Diagnostic accuracy,20,-0.5,0.0,1.5,18
+Gemini,Differential,20,1.8,2.5,2.3,5
+Gemini,History-taking,20,-0.95,-0.5,0.95,10
+Gemini,Testing,17,-0.8823529411764706,-1,0.8823529411764706,8
+Gemini,Reasoning and safety,20,0.55,0.0,2.05,4
+Gemini,Overall,17,-0.4117647058823529,0,4.529411764705882,2

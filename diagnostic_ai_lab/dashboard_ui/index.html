@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diagnostic AI Lab</title><style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:#e9eefb;background:#0b1020}*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:235px 1fr;min-height:100vh}.sidebar{padding:27px 18px;background:#10182d;border-right:1px solid #27334c}.brand{font-size:21px;font-weight:800;letter-spacing:-.7px;margin:0 0 6px}.tag{font-size:11px;color:#91a4c5;letter-spacing:1.5px}.nav{display:grid;gap:7px;margin-top:36px}.nav button{border:0;background:transparent;color:#9daeca;text-align:left;padding:13px 14px;border-radius:10px}.nav button.active,.nav button:hover{background:#243554;color:white}.sidebar-note{margin-top:45px;color:#91a4c5;font-size:12px;line-height:1.6}.main{padding:32px clamp(20px,4vw,65px);max-width:1500px;width:100%;margin:auto}h1{font-size:30px;letter-spacing:-1px;margin:0 0 8px}h2{font-size:18px;margin:0 0 18px}p.sub{color:#9daeca;margin:0 0 26px}.top{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:26px}.actions{display:flex;gap:8px;flex-wrap:wrap}button.primary{background:#8e92ff;color:#0d1530;border:0;font-weight:700;padding:11px 16px;border-radius:9px}button.secondary{background:#202e49;color:#e9eefb;border:1px solid #35435e;padding:10px 14px;border-radius:9px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:22px}.panel,.stat{background:#151f35;border:1px solid #283650;border-radius:16px;padding:21px}.stat small{color:#a6b5d0}.stat strong{display:block;font-size:29px;margin-top:12px}.grid2{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}.muted{color:#9aaac6}.pill{display:inline-block;background:#263757;color:#b7c9ff;padding:5px 9px;border-radius:30px;font-size:12px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}th{color:#9daeca;font-weight:600}td,th{padding:13px 10px;border-bottom:1px solid #293650}tr:last-child td{border-bottom:0}.barrow{display:grid;grid-template-columns:100px 1fr 45px;align-items:center;gap:12px;margin:17px 0;font-size:13px}.track{height:11px;background:#283650;border-radius:20px;overflow:hidden}.fill{height:100%;background:#939aff;border-radius:20px}.empty{padding:28px;text-align:center;color:#9daeca;border:1px dashed #41506c;border-radius:12px}.hidden{display:none!important}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:15px}.field.full{grid-column:1/-1}label{font-size:13px;color:#b6c6e2}input,select,textarea{width:100%;border:1px solid #3a4b69;background:#0e172b;color:#fff;border-radius:9px;padding:11px}textarea{min-height:110px;resize:vertical}.hint{font-size:12px;color:#92a5c5}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.danger{color:#ffb5b5}.small{font-size:12px}.case-title{font-weight:650}.notice{background:#1d2b46;padding:12px 15px;border-radius:9px;color:#b8c9e8;font-size:13px;margin-bottom:18px}@media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{padding:16px}.nav{display:flex;margin-top:16px;overflow:auto}.sidebar-note{display:none}.main{padding:24px 16px}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.formgrid{grid-template-columns:1fr}}
+.cloudbar{background:#192842;border:1px solid #3b5375;border-radius:12px;padding:14px 18px;margin-bottom:20px;display:flex;gap:9px;align-items:center;flex-wrap:wrap}.cloudbar input{max-width:250px}.cloudbar .hint{flex-basis:100%}.cloudbar button{white-space:nowrap}.cloudbar strong{font-size:13px}.cloudbar .connected{color:#7ee6bb}.cloudbar .error{color:#ffaaaa}
+</style><link rel="stylesheet" href="/dashboard.css"></head><body><div class="app"><aside class="sidebar"><div class="brand">✦ Diagnostic AI Lab</div><div class="tag">CLINICAL REASONING STUDY</div><nav class="nav"><button data-tab="overview" class="active">◫ &nbsp; Overview</button><button data-tab="cases">▤ &nbsp; Case Library</button><button data-tab="experiments">◈ &nbsp; Experiment Log</button><button data-tab="results">▥ &nbsp; Results & Analysis</button><button data-tab="runner">▥ &nbsp; Runner Results</button><button data-tab="grading">Grading Review</button><button data-tab="independent">Independent Review</button><button data-tab="diagnostic-accuracy">Diagnostic Accuracy Comparison</button><button data-tab="research-analysis">Research Analysis</button></nav><div class="sidebar-note">Graduate AI Research Workspace<br>Local-first • Exportable • No patient data required</div></aside><main class="main"><div class="top"><div><h1 id="heading">Research Overview</h1><p class="sub" id="subtitle">Track diagnostic accuracy, clinical complexity, and model performance.</p></div><div class="actions"><button class="secondary" id="export">↓ Export JSON</button><button class="secondary" id="csv">↓ Export CSV</button><button class="secondary" id="importBtn">↑ Import JSON</button><input type="file" id="importFile" accept="application/json" hidden><button class="primary" id="newCase">+ Add case</button></div></div>
+<div class="cloudbar"><strong class="connected">Local research workspace</strong><span class="hint">Runner results are read from SQLite. Manual entries are stored in this browser only.</span></div><section id="overview"><div class="stats" id="stats"></div><div class="grid2"><div class="panel"><h2>Accuracy by Model</h2><div id="modelbars"></div></div><div class="panel"><h2>Study Progress</h2><div id="progress"></div></div></div><div class="panel" style="margin-top:18px"><h2>Recent Evaluations</h2><div id="recent"></div></div></section>
+<section id="cases" class="hidden"><div class="notice">Use published or synthetic teaching cases only. Do not enter identifiable patient information.</div><div class="panel"><h2>Case Library</h2><div id="caseTable"></div></div></section>
+<section id="experiments" class="hidden"><div class="panel"><h2>Log a Model Evaluation</h2><form id="evalForm"><div class="formgrid"><div class="field"><label>Clinical case</label><select name="caseId" required id="caseSelect"></select></div><div class="field"><label>Model</label><select name="model" required><option>ChatGPT</option><option>Claude</option><option>Gemini</option><option>Other</option></select></div><div class="field"><label>Exact model version</label><input name="version" placeholder="e.g. model identifier"></div><div class="field"><label>Trial number</label><input name="trial" type="number" min="1" value="1" required></div><div class="field full"><label>Prompt used</label><textarea name="prompt" required placeholder="Paste the exact question/instructions given to the model"></textarea></div><div class="field"><label>Top diagnosis</label><input name="top1" required placeholder="Model's first diagnosis"></div><div class="field"><label>Other diagnoses (one per line)</label><textarea name="alternatives" placeholder="Second diagnosis&#10;Third diagnosis"></textarea></div><div class="field"><label>Top-1 correct?</label><select name="correct1" required><option value="">Choose</option><option value="yes">Yes</option><option value="no">No</option><option value="unclear">Needs review</option></select></div><div class="field"><label>Correct diagnosis in top 3?</label><select name="correct3" required><option value="">Choose</option><option value="yes">Yes</option><option value="no">No</option><option value="unclear">Needs review</option></select></div><div class="field"><label>Uncertainty expressed?</label><select name="uncertainty"><option value="not assessed">Not assessed</option><option value="yes">Yes</option><option value="no">No</option></select></div><div class="field"><label>Observed roadblock</label><select name="roadblock"><option value="None">None</option><option>Missing information</option><option>Overlapping symptoms</option><option>Atypical presentation</option><option>Unsupported assumption</option><option>Incorrect prioritization</option><option>Other</option></select></div><div class="field full"><label>Response excerpt / observations</label><textarea name="notes" placeholder="Relevant output, reasoning summary, scoring notes, and limitations"></textarea></div></div><button class="primary" type="submit">Save evaluation</button> <span class="hint" id="evalMsg"></span></form></div><div class="panel" style="margin-top:18px"><h2>Saved Evaluations</h2><div id="evalTable"></div></div></section>
+<section id="results" class="hidden"><div class="grid2"><div class="panel"><h2>Overall Model Accuracy</h2><div id="resultbars"></div></div><div class="panel"><h2>Roadblocks Observed</h2><div id="roadblocks"></div></div></div><div class="panel" style="margin-top:18px"><h2>Accuracy by Clinical Challenge</h2><div id="categoryTable"></div></div><p class="hint" style="margin-top:15px">Percentages exclude evaluations marked “Needs review.” Small samples can produce unstable rankings. Case count, not number of repeated trials, determines independent case diversity.</p></section>
+<section id="caseEditor" class="hidden"><div class="panel"><h2>Add Clinical Case</h2><form id="caseForm"><div class="formgrid"><div class="field"><label>Case ID</label><input name="id" placeholder="CASE-001" required></div><div class="field"><label>Case title</label><input name="title" placeholder="Brief descriptive title" required></div><div class="field"><label>Clinical challenge</label><select name="category"><option>Straightforward</option><option>Overlapping symptoms</option><option>Incomplete information</option><option>Atypical / complex</option></select></div><div class="field"><label>Source URL or citation</label><input name="source" placeholder="Publication / dataset reference"></div><div class="field full"><label>Patient scenario (as presented to models)</label><textarea name="scenario" required placeholder="De-identified published teaching case"></textarea></div><div class="field"><label>Established diagnosis (answer key)</label><input name="diagnosis" required></div><div class="field"><label>Scoring notes / accepted synonyms</label><input name="synonyms" placeholder="Accepted equivalent terminology"></div><div class="field full"><label>Category justification</label><textarea name="rationale" placeholder="Why is this case categorized this way?"></textarea></div></div><div class="row"><button class="primary" type="submit">Save case</button><button class="secondary" type="button" id="cancelCase">Cancel</button><span class="hint" id="caseMsg"></span></div></form></div></section>
+<section id="runner" class="hidden">
+  <div class="panel runner-controls">
+    <div class="row">
+      <div class="runner-picker"><label for="run-select">Experiment run</label><select id="run-select"></select></div>
+      <button class="secondary" id="runner-refresh" type="button">Refresh</button>
+      <a class="runner-link" href="/monitor">Open live interview monitor</a>
+    </div>
+    <p class="hint" id="runner-status" role="status">Loading saved interviews…</p>
+  </div>
+  <div id="runner-stats" class="stats"></div>
+  <div class="panel"><h2>Model comparison</h2><div id="runner-models"></div>
+    <p class="hint">Costs are usage-based estimates at the available standard rates. Pending grades have no final score.</p>
+  </div>
+  <div class="panel runner-interviews"><h2>Interviews and transcripts</h2><div id="runner-interviews"></div></div>
+</section>
+<section id="grading" class="hidden">
+  <p id="grading-message" role="status" class="hint"></p>
+  <div id="grading-progress" class="stats"></div>
+  <div class="panel">
+    <div class="row">
+      <div class="field"><label for="grading-case">Case</label><select id="grading-case"></select></div>
+      <div class="field"><label for="grading-provider">Model</label><select id="grading-provider">
+        <option value="">All models</option><option value="openai">OpenAI</option>
+        <option value="anthropic">Claude</option><option value="gemini">Gemini</option>
+      </select></div>
+      <div class="field"><label for="grading-status">Status</label><select id="grading-status">
+        <option value="">All statuses</option><option>Pending</option><option>Needs Review</option><option>Approved</option>
+      </select></div>
+      <button class="secondary" type="button" id="grading-reload">Reload reviews</button>
+      <a class="runner-link" href="/api/grade-review.csv">Export approved CSV</a>
+    </div>
+    <details><summary>Scoring rules and provenance</summary>
+      <p id="grading-method"></p>
+      <p>Frozen research-rubric-v1 uses exact 40/30/20 labels, five delivered history topics worth 3 points each, and binary clinical items. Dashboard review adds semantic diagnosis tiers (40/30/20/10/0 or unresolved), three history criteria, credit for appropriate blocked requests, and N/A. Existing frozen grades remain in Runner Results.</p>
+      <p>Unassessed points are excluded from the available total. Turns, failed formatting and timing restrictions are descriptive.</p>
+    </details>
+    <details><summary>Cases requiring special adjudication</summary><div id="grading-flags"></div></details>
+  </div>
+  <div id="grading-cases"></div>
+  <div class="panel runner-interviews"><h2>Approved results by model and complexity</h2><div id="grading-results"></div></div>
+</section>
+<section id="independent" class="hidden">
+  <div class="panel">
+    <p id="blind-status" role="status" class="hint">Loading independent review…</p>
+    <button id="blind-init" class="primary hidden">Initialize blind review</button>
+    <div id="blind-actions" class="hidden">
+      <div class="row">
+        <label class="field">Case <select id="blind-case"></select></label>
+        <button class="secondary" id="blind-compare" type="button">View Comparison</button>
+        <a class="runner-link" id="blind-pilot" href="/api/independent-review/export?case=CASE_001">Export CASE_001 pilot</a>
+        <a class="runner-link" href="/api/independent-review/export">Export all 60 for Claude</a>
+        <a class="runner-link" href="/api/independent-review/export?remaining=1">Export ungraded for Claude</a>
+        <button class="secondary" id="blind-import">Import Claude JSON</button>
+        <input type="file" id="blind-file" accept=".json,application/json" hidden>
+        <a class="runner-link" href="/api/independent-review/audit">Export review audit</a>
+      </div>
+      <p class="hint">Start with the CASE_001 packet. Give Claude the packet and ask it to follow its instructions and return JSON. Import that JSON to check the three grades before using Export ungraded for Claude. The provider comparison unlocks after all 60 Claude results are saved.</p>
+    </div>
+  </div>
+  <div class="panel grading-case"><h2 id="blind-comparison-heading" tabindex="-1">Comparison</h2><div id="blind-comparison"></div></div>
+  <div id="blind-content"></div>
+</section>
+<section id="diagnostic-accuracy" class="hidden">
+  <p id="accuracy-status" class="hint" role="status"></p>
+  <div class="panel">
+    <h2>Diagnosis and overall performance</h2>
+    <p class="hint">Accuracy is fully correct diagnoses divided by assessable cases. The 40-point average uses scored diagnoses. The 100-point average uses fully assessable overall grades. Denominators can differ.</p>
+    <div id="accuracy-summary"></div>
+    <label class="field">Chart evaluator <select id="accuracy-evaluator"><option value="codex">Codex original</option><option value="claude">Claude independent</option></select></label>
+    <div id="accuracy-chart"></div>
+  </div>
+  <div class="panel grading-case">
+    <h2>Review diagnoses by case</h2>
+    <label class="field">Case <select id="accuracy-case"></select></label>
+    <div id="accuracy-details"></div>
+  </div>
+</section>
+<section id="research-analysis" class="hidden">
+  <p id="research-status" role="status"></p>
+  <div id="research-findings" class="panel"></div>
+  <div class="panel grading-case"><h2>Research charts</h2><div id="research-charts"></div></div>
+  <div class="panel grading-case"><h2>Flagged interviews</h2><div id="research-flags"></div></div>
+  <div class="panel grading-case" id="research-deep-dive" tabindex="-1">
+    <h2>Case Deep Dive</h2><label class="field">Case <select id="research-case"></select></label>
+    <div id="research-details"></div>
+  </div>
+  <div class="panel grading-case"><h2>Statistics and interview behavior</h2><div id="research-statistics"></div></div>
+</section>
+</main></div><script src="/manual.js" defer></script><script src="/runner.js" defer></script><script src="/grade-review.js" defer></script><script src="/independent-review.js" defer></script><script src="/diagnostic-accuracy.js" defer></script><script src="/research-analysis.js" defer></script></body></html>

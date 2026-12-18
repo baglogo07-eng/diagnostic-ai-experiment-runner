@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_019",
+  "complexity": "more",
+  "opening": "I have had recurring pain low on the right side of my abdomen.",
+  "topics": {
+    "onset": "It has been recurring for nine months.",
+    "symptom_details": "Pain episodes occur once or twice weekly and may last about a day.",
+    "associated_history": "Sometimes the pain is near the belly button and I vomit.",
+    "relevant_background": "No fever, urinary symptoms, bowel changes, or weight loss were reported.",
+    "additional_history": "Prior visits did not identify a specific cause.",
+    "exam": "Vital signs were stable, with right lower quadrant tenderness and no rebound.",
+    "initial_tests": {
+      "response": "Blood count and inflammatory markers were normal.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Repeat ultrasound showed a partially compressible appendix and persistent wall thickening. No free fluid was seen.",
+      "available_from_turn": 5
+    }
+  }
+}

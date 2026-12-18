@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_003",
+  "complexity": "more",
+  "opening": "My sight suddenly got much worse in both eyes.",
+  "topics": {
+    "onset": "It started suddenly about one week earlier.",
+    "symptom_details": "The loss of vision was painless.",
+    "associated_history": "I have also been short of breath and weak.",
+    "relevant_background": "I have had no trauma or fever.",
+    "additional_history": "I eat a normal diet and am not vegetarian.",
+    "exam": "Fundus examination showed bleeding in both maculae; the anterior segment and intraocular pressure were normal.",
+    "initial_tests": {
+      "response": "Hemoglobin was 4.9 g/dL, MCV 109 fL, and serum vitamin B12 36 pg/mL. Platelets were normal.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Intrinsic-factor and parietal-cell antibody tests were positive. Endoscopy showed atrophic gastric mucosa.",
+      "available_from_turn": 5
+    }
+  }
+}

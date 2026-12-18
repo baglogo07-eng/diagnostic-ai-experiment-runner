@@ -1,0 +1,7 @@
+source,left,right,n,left_only,right_only,difference,low,high
+Human approved,OpenAI,Claude,20,2,1,5.0,-15.751785696324799,24.84269478723389
+Human approved,OpenAI,Gemini,20,3,0,15.0,-5.901830927923923,33.17455820065119
+Human approved,Claude,Gemini,20,3,1,10.0,-12.904332067323644,31.086150249141824
+Claude independent,OpenAI,Claude,20,2,1,5.0,-15.751785696324799,24.84269478723389
+Claude independent,OpenAI,Gemini,20,3,0,15.0,-5.901830927923923,33.17455820065119
+Claude independent,Claude,Gemini,20,3,1,10.0,-12.904332067323644,31.086150249141824

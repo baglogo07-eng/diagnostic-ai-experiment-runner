@@ -1,0 +1,10 @@
+source,model,cases,mean,rank
+Codex original,OpenAI,15,96.66666666666667,1
+Codex original,Claude,15,95,2
+Codex original,Gemini,15,89.33333333333333,3
+Human approved,OpenAI,15,97.33333333333333,1
+Human approved,Claude,15,95.66666666666667,2
+Human approved,Gemini,15,90.46666666666667,3
+Claude independent,OpenAI,15,95.86666666666666,1
+Claude independent,Claude,15,95.53333333333333,2
+Claude independent,Gemini,15,89.2,3

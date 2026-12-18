@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_016",
+  "complexity": "less",
+  "opening": "There is a pink spot on one of my upper front teeth.",
+  "topics": {
+    "onset": "It has been present for about one month.",
+    "symptom_details": "The tooth has mild pain.",
+    "associated_history": "I have not injured that tooth.",
+    "relevant_background": "It is on the upper left central incisor.",
+    "additional_history": "My medical history was unremarkable.",
+    "exam": "The tooth had a rough buccal edge with a visible pink spot.",
+    "initial_tests": {
+      "response": "Dental radiographs showed a cervical defect and widening of the periodontal ligament space.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "No traumatic fracture was seen on the documented evaluation.",
+      "available_from_turn": 5
+    }
+  }
+}

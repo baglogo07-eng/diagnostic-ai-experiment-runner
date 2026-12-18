@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_020",
+  "complexity": "less",
+  "opening": "I noticed a lump near my left nipple.",
+  "topics": {
+    "onset": "I first noticed it four months earlier.",
+    "symptom_details": "It grew from about 2 cm to about 3 cm.",
+    "associated_history": "It has not been painful or ulcerated.",
+    "relevant_background": "There has been no trauma or surgery to the area.",
+    "additional_history": "No relevant family history was reported.",
+    "exam": "A circumscribed soft 3 cm mass was palpable behind the left nipple without axillary nodes.",
+    "initial_tests": {
+      "response": "Ultrasound and mammography showed a circumscribed retroareolar mass with a BI-RADS 4A assessment.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Sampling found cuticular material and squamous epithelium.",
+      "available_from_turn": 5
+    }
+  }
+}

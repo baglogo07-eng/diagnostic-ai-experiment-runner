@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_004",
+  "complexity": "more",
+  "opening": "My left breast is swollen, painful, and itchy.",
+  "topics": {
+    "onset": "The symptoms have been present for six weeks.",
+    "symptom_details": "The changes affect the left breast only.",
+    "associated_history": "I had textured implants placed in both breasts six years ago.",
+    "relevant_background": "I smoke about three cigarettes daily.",
+    "additional_history": "Breast cancer runs on my mother's side.",
+    "exam": "The left breast was swollen compared with the right.",
+    "initial_tests": {
+      "response": "Ultrasound showed fluid around the left implant. MRI showed capsule enhancement and left axillary nodes without implant rupture.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Fluid cytology did not show malignant cells. Capsule sampling showed scattered large atypical cells that stained positive for CD30 and negative for ALK.",
+      "available_from_turn": 5
+    }
+  }
+}

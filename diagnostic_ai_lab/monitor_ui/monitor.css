@@ -1,0 +1,22 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; background: #f3f6f4; color: #162c29; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #123831; color: #fff; padding: 1rem max(1.25rem, calc((100% - 880px) / 2)); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+header span:last-child { color: #d1ebe3; overflow-wrap: anywhere; }
+main { max-width: 920px; margin: 2.5rem auto; padding: 0 1.25rem 3rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.045em; margin: 0 0 1.4rem; }
+nav, .toolbar { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
+nav { margin-bottom: 1.2rem; }
+button, select { font: inherit; border: 1px solid #8da69d; border-radius: .45rem; padding: .55rem .8rem; color: inherit; background: #fff; max-width: 100%; }
+button { cursor: pointer; }
+button[aria-pressed="true"] { background: #24594c; color: #fff; border-color: #24594c; }
+:focus-visible { outline: 3px solid #29786b; outline-offset: 3px; }
+.status { border-left: 3px solid #548678; padding: .65rem .85rem; background: #e4eee8; overflow-wrap: anywhere; }
+article, details { background: #fff; border: 1px solid #cad9d1; border-radius: .6rem; padding: .85rem 1rem; margin: .65rem 0; overflow-wrap: anywhere; }
+article strong { display: block; }
+article p, pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: .4rem 0 0; }
+article[data-kind="error"], article[data-kind="run_failed"] { border-left: 4px solid #a03c36; }
+article[data-kind="retry"] { border-left: 4px solid #9c680e; }
+article[data-kind="diagnosis"] { border-left: 4px solid #31775e; }
+summary { cursor: pointer; font-weight: 650; }
+small { display: block; color: #42645b; margin-top: .4rem; }

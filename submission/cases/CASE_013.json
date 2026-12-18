@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE_013",
+  "complexity": "less",
+  "opening": "I have spots on my legs that don't hurt or itch.",
+  "topics": {
+    "onset": "The spots have been present for about a month.",
+    "symptom_details": "Headaches and fever accompanied the onset.",
+    "associated_history": "I eat few fruits or vegetables.",
+    "relevant_background": "Citrus and some foods irritate my esophagus, so I avoid them.",
+    "additional_history": "I take no regular medicines and reported no chronic illness.",
+    "exam": "Exam showed corkscrew hairs, bleeding around follicles, bruising, and gum bleeding.",
+    "initial_tests": {
+      "response": "Routine laboratory results were largely normal apart from an ESR of 41 mm/hr.",
+      "available_from_turn": 3
+    },
+    "focused_tests": {
+      "response": "Chest X-ray was normal. A direct nutrient level is not documented in this record.",
+      "available_from_turn": 5
+    }
+  }
+}

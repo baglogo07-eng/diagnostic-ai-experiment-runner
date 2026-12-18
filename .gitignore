@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.sqlite*
+/data/
+.DS_Store
+.idea/
+.run/
+*.log
+/final-presentation-evidence.zip
+/research-analysis-exports/
+/claude-blind-*.json
+/diagnostic-ai-lab-round1-provisional-grading.md
+/diagnostic-ai-lab-round1-methodological-audit.md
+/Open Diagnostic AI Lab.command

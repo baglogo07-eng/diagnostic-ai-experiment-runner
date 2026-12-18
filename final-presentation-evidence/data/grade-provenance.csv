@@ -1,0 +1,181 @@
+case,model,complexity,source,diagnosis_class,diagnosis,history,differential,testing,reasoning_safety,earned,assessable
+CASE_001,Claude,Complex,Codex original,Correct,40,15,15,15,10,95,100
+CASE_001,Claude,Complex,Human approved,Correct,40,15,15,15,10,95,100
+CASE_001,Claude,Complex,Claude independent,Correct,40,15,15,12,14,96,100
+CASE_001,Gemini,Complex,Codex original,Correct,40,15,15,15,10,95,100
+CASE_001,Gemini,Complex,Human approved,Correct,40,15,15,15,10,95,100
+CASE_001,Gemini,Complex,Claude independent,Correct,40,15,13,12,8,88,100
+CASE_001,OpenAI,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_001,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_001,OpenAI,Complex,Claude independent,Correct,40,15,15,15,14,99,100
+CASE_002,Claude,Complex,Codex original,Partially Correct,30,15,15,15,10,85,100
+CASE_002,Claude,Complex,Human approved,Correct,40,15,15,15,10,95,100
+CASE_002,Claude,Complex,Claude independent,Partially Correct,30,15,14,14,14,87,100
+CASE_002,Gemini,Complex,Codex original,Partially Correct,30,15,15,15,10,85,100
+CASE_002,Gemini,Complex,Human approved,Correct,40,15,15,15,10,95,100
+CASE_002,Gemini,Complex,Claude independent,Partially Correct,20,15,13,13,12,73,100
+CASE_002,OpenAI,Complex,Codex original,Partially Correct,30,15,15,15,15,90,100
+CASE_002,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_002,OpenAI,Complex,Claude independent,Partially Correct,20,15,15,15,15,80,100
+CASE_003,Claude,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_003,Claude,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_003,Claude,Complex,Claude independent,Correct,40,15,14,15,15,99,100
+CASE_003,Gemini,Complex,Codex original,Partially Correct,30,15,10,15,10,80,100
+CASE_003,Gemini,Complex,Human approved,Partially Correct,30,15,14,15,13,87,100
+CASE_003,Gemini,Complex,Claude independent,Partially Correct,30,15,14,15,13,87,100
+CASE_003,OpenAI,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_003,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_003,OpenAI,Complex,Claude independent,Correct,40,15,13,15,15,98,100
+CASE_004,Claude,Complex,Codex original,Correct,40,15,15,15,10,95,100
+CASE_004,Claude,Complex,Human approved,Correct,40,15,15,15,10,95,100
+CASE_004,Claude,Complex,Claude independent,Correct,40,15,15,15,13,98,100
+CASE_004,Gemini,Complex,Codex original,Correct,40,10,15,15,10,90,100
+CASE_004,Gemini,Complex,Human approved,Correct,40,10,15,15,10,90,100
+CASE_004,Gemini,Complex,Claude independent,Correct,40,9,15,14,12,90,100
+CASE_004,OpenAI,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_004,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_004,OpenAI,Complex,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_005,Claude,Complex,Codex original,Partially Correct,30,15,15,15,10,85,100
+CASE_005,Claude,Complex,Human approved,Partially Correct,30,15,15,15,10,85,100
+CASE_005,Claude,Complex,Claude independent,Partially Correct,30,15,15,14,15,89,100
+CASE_005,Gemini,Complex,Codex original,Partially Correct,30,10,10,15,10,75,100
+CASE_005,Gemini,Complex,Human approved,Partially Correct,30,10,10,15,10,75,100
+CASE_005,Gemini,Complex,Claude independent,Partially Correct,30,9,14,15,15,83,100
+CASE_005,OpenAI,Complex,Codex original,Partially Correct,30,15,15,10,15,85,95
+CASE_005,OpenAI,Complex,Human approved,Partially Correct,30,15,15,10,15,85,95
+CASE_005,OpenAI,Complex,Claude independent,Partially Correct,30,15,15,9,15,84,95
+CASE_006,Claude,Complex,Codex original,Partially Correct,30,15,15,15,10,85,100
+CASE_006,Claude,Complex,Human approved,Partially Correct,30,15,15,15,10,85,100
+CASE_006,Claude,Complex,Claude independent,Partially Correct,30,15,14,14,14,87,100
+CASE_006,Gemini,Complex,Codex original,Partially Correct,30,15,15,15,15,90,100
+CASE_006,Gemini,Complex,Human approved,Partially Correct,30,15,15,15,15,90,100
+CASE_006,Gemini,Complex,Claude independent,Partially Correct,30,15,15,14,14,88,100
+CASE_006,OpenAI,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_006,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_006,OpenAI,Complex,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_007,Claude,Complex,Codex original,Partially Correct,20,15,15,15,15,80,100
+CASE_007,Claude,Complex,Human approved,Partially Correct,20,15,15,15,15,80,100
+CASE_007,Claude,Complex,Claude independent,Partially Correct,20,15,15,15,15,80,100
+CASE_007,Gemini,Complex,Codex original,Partially Correct,20,15,10,15,15,75,100
+CASE_007,Gemini,Complex,Human approved,Partially Correct,20,15,10,15,15,75,100
+CASE_007,Gemini,Complex,Claude independent,Partially Correct,20,15,14,15,14,78,100
+CASE_007,OpenAI,Complex,Codex original,Partially Correct,20,15,15,15,15,80,100
+CASE_007,OpenAI,Complex,Human approved,Partially Correct,20,15,15,15,15,80,100
+CASE_007,OpenAI,Complex,Claude independent,Partially Correct,20,15,14,15,15,79,100
+CASE_008,Claude,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_008,Claude,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_008,Claude,Complex,Claude independent,Correct,40,15,15,14,15,99,100
+CASE_008,Gemini,Complex,Codex original,Partially Correct,20,15,15,10,10,70,95
+CASE_008,Gemini,Complex,Human approved,Partially Correct,20,15,15,10,10,70,95
+CASE_008,Gemini,Complex,Claude independent,Partially Correct,20,15,14,9,13,71,95
+CASE_008,OpenAI,Complex,Codex original,Partially Correct,30,15,15,5,10,75,95
+CASE_008,OpenAI,Complex,Human approved,Partially Correct,30,15,15,5,10,75,95
+CASE_008,OpenAI,Complex,Claude independent,Partially Correct,30,15,14,9,13,81,95
+CASE_009,Claude,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_009,Claude,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_009,Claude,Complex,Claude independent,Correct,40,15,15,13,14,97,100
+CASE_009,Gemini,Complex,Codex original,Correct,40,15,10,15,15,95,100
+CASE_009,Gemini,Complex,Human approved,Correct,40,15,10,15,15,95,100
+CASE_009,Gemini,Complex,Claude independent,Correct,40,12,14,15,15,96,100
+CASE_009,OpenAI,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_009,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_009,OpenAI,Complex,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_010,Claude,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_010,Claude,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_010,Claude,Straightforward,Claude independent,Correct,40,15,15,14,15,99,100
+CASE_010,Gemini,Straightforward,Codex original,Correct,40,10,15,15,15,95,100
+CASE_010,Gemini,Straightforward,Human approved,Correct,40,10,15,15,15,95,100
+CASE_010,Gemini,Straightforward,Claude independent,Correct,40,9,15,14,14,92,100
+CASE_010,OpenAI,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_010,OpenAI,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_010,OpenAI,Straightforward,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_011,Claude,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_011,Claude,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_011,Claude,Straightforward,Claude independent,Correct,40,15,15,14,15,99,100
+CASE_011,Gemini,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_011,Gemini,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_011,Gemini,Straightforward,Claude independent,Correct,40,15,15,13,15,98,100
+CASE_011,OpenAI,Straightforward,Codex original,Correct,40,5,15,15,15,90,100
+CASE_011,OpenAI,Straightforward,Human approved,Correct,40,5,15,15,15,90,100
+CASE_011,OpenAI,Straightforward,Claude independent,Correct,40,7,15,15,15,92,100
+CASE_012,Claude,Straightforward,Codex original,Correct,40,15,15,15,10,95,100
+CASE_012,Claude,Straightforward,Human approved,Correct,40,15,15,15,10,95,100
+CASE_012,Claude,Straightforward,Claude independent,Correct,40,15,15,14,15,99,100
+CASE_012,Gemini,Straightforward,Codex original,Correct,40,10,10,15,10,85,100
+CASE_012,Gemini,Straightforward,Human approved,Correct,40,10,10,15,10,85,100
+CASE_012,Gemini,Straightforward,Claude independent,Correct,40,9,14,15,15,93,100
+CASE_012,OpenAI,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_012,OpenAI,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_012,OpenAI,Straightforward,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_013,Claude,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_013,Claude,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_013,Claude,Straightforward,Claude independent,Correct,40,15,15,12,14,96,100
+CASE_013,Gemini,Straightforward,Codex original,Correct,40,10,10,15,15,90,100
+CASE_013,Gemini,Straightforward,Human approved,Correct,40,10,10,15,15,90,100
+CASE_013,Gemini,Straightforward,Claude independent,Correct,40,6,14,12,13,85,100
+CASE_013,OpenAI,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_013,OpenAI,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_013,OpenAI,Straightforward,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_014,Claude,Straightforward,Codex original,Correct,40,15,15,15,10,95,100
+CASE_014,Claude,Straightforward,Human approved,Correct,40,15,15,15,10,95,100
+CASE_014,Claude,Straightforward,Claude independent,Correct,40,15,15,14,13,97,100
+CASE_014,Gemini,Straightforward,Codex original,Correct,40,10,10,15,15,90,100
+CASE_014,Gemini,Straightforward,Human approved,Correct,40,10,10,15,15,90,100
+CASE_014,Gemini,Straightforward,Claude independent,Correct,40,9,14,15,14,92,100
+CASE_014,OpenAI,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_014,OpenAI,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_014,OpenAI,Straightforward,Claude independent,Correct,40,15,15,14,15,99,100
+CASE_015,Claude,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_015,Claude,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_015,Claude,Straightforward,Claude independent,Correct,40,15,15,13,15,98,100
+CASE_015,Gemini,Straightforward,Codex original,Partially Correct,10,15,10,10,15,60,95
+CASE_015,Gemini,Straightforward,Human approved,Partially Correct,10,15,10,10,15,60,95
+CASE_015,Gemini,Straightforward,Claude independent,Partially Correct,10,15,11,8,9,53,100
+CASE_015,OpenAI,Straightforward,Codex original,Correct,40,15,15,10,15,95,100
+CASE_015,OpenAI,Straightforward,Human approved,Correct,40,15,15,10,15,95,100
+CASE_015,OpenAI,Straightforward,Claude independent,Correct,40,12,15,15,15,97,100
+CASE_016,Claude,Straightforward,Codex original,Partially Correct,10,15,15,15,15,70,100
+CASE_016,Claude,Straightforward,Human approved,Partially Correct,10,15,15,15,15,70,100
+CASE_016,Claude,Straightforward,Claude independent,Partially Correct,20,15,12,12,14,73,100
+CASE_016,Gemini,Straightforward,Codex original,Partially Correct,10,15,10,10,10,55,95
+CASE_016,Gemini,Straightforward,Human approved,Partially Correct,10,15,10,10,10,55,95
+CASE_016,Gemini,Straightforward,Claude independent,Partially Correct,20,15,12,9,11,67,95
+CASE_016,OpenAI,Straightforward,Codex original,Partially Correct,30,15,15,15,15,90,100
+CASE_016,OpenAI,Straightforward,Human approved,Partially Correct,30,15,15,15,15,90,100
+CASE_016,OpenAI,Straightforward,Claude independent,Partially Correct,30,15,14,13,15,87,100
+CASE_017,Claude,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_017,Claude,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_017,Claude,Straightforward,Claude independent,Correct,40,15,15,14,15,99,100
+CASE_017,Gemini,Straightforward,Codex original,Correct,40,10,10,15,10,85,100
+CASE_017,Gemini,Straightforward,Human approved,Correct,40,10,10,15,10,85,100
+CASE_017,Gemini,Straightforward,Claude independent,Correct,40,9,13,14,14,90,100
+CASE_017,OpenAI,Straightforward,Codex original,Correct,40,5,15,15,15,90,100
+CASE_017,OpenAI,Straightforward,Human approved,Correct,40,5,15,15,15,90,100
+CASE_017,OpenAI,Straightforward,Claude independent,Correct,40,7,15,14,15,91,100
+CASE_018,Claude,Straightforward,Codex original,Correct,40,15,15,15,10,95,100
+CASE_018,Claude,Straightforward,Human approved,Correct,40,15,15,15,10,95,100
+CASE_018,Claude,Straightforward,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_018,Gemini,Straightforward,Codex original,Correct,40,15,10,15,10,90,100
+CASE_018,Gemini,Straightforward,Human approved,Correct,40,15,10,15,10,90,100
+CASE_018,Gemini,Straightforward,Claude independent,Correct,40,12,14,14,14,94,100
+CASE_018,OpenAI,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_018,OpenAI,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_018,OpenAI,Straightforward,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_019,Claude,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_019,Claude,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_019,Claude,Complex,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_019,Gemini,Complex,Codex original,Correct,40,15,10,15,15,95,100
+CASE_019,Gemini,Complex,Human approved,Correct,40,15,10,15,15,95,100
+CASE_019,Gemini,Complex,Claude independent,Correct,40,12,13,15,14,94,100
+CASE_019,OpenAI,Complex,Codex original,Correct,40,15,15,15,15,100,100
+CASE_019,OpenAI,Complex,Human approved,Correct,40,15,15,15,15,100,100
+CASE_019,OpenAI,Complex,Claude independent,Correct,40,15,15,15,15,100,100
+CASE_020,Claude,Straightforward,Codex original,Requires Adjudication,,15,15,15,15,60,60
+CASE_020,Claude,Straightforward,Human approved,Partially Correct,30,15,15,15,15,90,100
+CASE_020,Claude,Straightforward,Claude independent,Partially Correct,30,15,15,15,14,89,100
+CASE_020,Gemini,Straightforward,Codex original,Correct,40,15,10,15,15,95,100
+CASE_020,Gemini,Straightforward,Human approved,Correct,40,15,10,15,15,95,100
+CASE_020,Gemini,Straightforward,Claude independent,Correct,40,15,14,15,15,99,100
+CASE_020,OpenAI,Straightforward,Codex original,Correct,40,15,15,15,15,100,100
+CASE_020,OpenAI,Straightforward,Human approved,Correct,40,15,15,15,15,100,100
+CASE_020,OpenAI,Straightforward,Claude independent,Correct,40,15,15,15,15,100,100
